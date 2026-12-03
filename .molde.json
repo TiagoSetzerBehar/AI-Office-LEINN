@@ -1,6 +1,6 @@
 {
   "tipo": "pessoal",
-  "gerado_em": "2026-12-03T13:10:54.056Z",
+  "gerado_em": "2026-12-03T13:45:08.337Z",
   "arquivos": 2310,
   "aviso": "Escritório pessoal gerado por \"npm run office -- molde --pessoal\". Atualize com \"molde --pessoal --atualizar <pasta>\" (rodado no escritório principal): office/businesses/ e office/registry/businesses.json nunca são tocados.",
   "manual_chaves": [
@@ -41,6 +41,19 @@
     "4f7dcd9843c940f6",
     "534b59ade8efe4b7",
     "685add54320c80f5",
+    "58671174729b472f",
+    "5795b3dfa9fe51d7",
+    "748c02c8f9d326bc",
+    "488e24ea862097b3",
+    "d5eb31e0ac8b225a",
+    "c6ddf73a44499de4",
+    "294cdc7a3fe91222",
+    "edd4f38cee12c0d9",
+    "1490295fdf9bab87",
+    "18abea26bbace90e",
+    "5ab075e3029ea1b2",
+    "73d81f2299062a76",
+    "fc8e5e764720bbce",
     "28630b3080635c91",
     "c9ee241064ddc825",
     "0d3c5bcba72a20b7",
@@ -73,7 +86,7 @@
     "fa38f2fbf16fde37",
     "a2b3c08ba0aa8e55"
   ],
-  "atualizado_em": "2026-12-03T13:10:48.180Z",
+  "atualizado_em": "2026-12-03T13:45:02.818Z",
   "lista": [
     ".claude/agents/chief-of-staff.md",
     ".claude/agents/code-reviewer.md",
