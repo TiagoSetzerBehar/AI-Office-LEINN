@@ -1,0 +1,24 @@
+{
+  "id": "leinn",
+  "name": "LEINN",
+  "description": "",
+  "departments_enabled": [
+    "operations",
+    "automation",
+    "strategy",
+    "finance",
+    "commercial",
+    "marketing"
+  ],
+  "permissions": {
+    "external_actions_require_approval": true,
+    "allowed_external_systems": [],
+    "notes": "Publicar, enviar mensagens, gastar dinheiro ou alterar sistemas externos exige aprovação explícita do fundador."
+  },
+  "constraints": [],
+  "created": {
+    "at": "2026-12-03T13:02:21.122Z",
+    "by": "chief-of-staff",
+    "quote": "quero ter o ai office para projeto dentro da leinn"
+  }
+}

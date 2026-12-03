@@ -1,0 +1,210 @@
+{
+ "avatars": {
+  "Business_Male_02": {
+   "avatar": "Professions/Business_Male_02",
+   "file": "Business_Male_02.glb",
+   "faces": 7448,
+   "facesLod": 2606,
+   "bones": 80,
+   "clips": {
+    "sit_type": 5.4,
+    "sit_idle": 12.067,
+    "talk": 12.067,
+    "listen": 12.067,
+    "idle": 11.067
+   },
+   "materials": [
+    "body",
+    "head",
+    "opacity"
+   ],
+   "bytes": 1563252,
+   "variants": {},
+   "label": "terno azul-marinho com gravata",
+   "dark": true,
+   "variantLabels": {}
+  },
+  "Business_Male_03": {
+   "avatar": "Professions/Business_Male_03",
+   "file": "Business_Male_03.glb",
+   "faces": 7810,
+   "facesLod": 2732,
+   "bones": 80,
+   "clips": {
+    "sit_type": 5.4,
+    "sit_idle": 12.067,
+    "talk": 12.067,
+    "listen": 12.067,
+    "idle": 11.067
+   },
+   "materials": [
+    "body",
+    "head",
+    "opacity"
+   ],
+   "bytes": 1629124,
+   "variants": {},
+   "label": "terno preto com gravata",
+   "dark": true,
+   "variantLabels": {}
+  },
+  "Business_Male_05": {
+   "avatar": "Professions/Business_Male_05",
+   "file": "Business_Male_05.glb",
+   "faces": 7164,
+   "facesLod": 2506,
+   "bones": 80,
+   "clips": {
+    "sit_type": 5.4,
+    "sit_idle": 12.067,
+    "talk": 12.067,
+    "listen": 12.067,
+    "idle": 11.067
+   },
+   "materials": [
+    "body",
+    "head"
+   ],
+   "bytes": 1550100,
+   "variants": {
+    "azul": "Business_Male_05_azul.webp"
+   },
+   "label": "terno grafite xadrez, camisa branca",
+   "dark": true,
+   "variantLabels": {
+    "azul": "terno grafite xadrez, camisa azul-clara"
+   }
+  },
+  "Business_Male_06": {
+   "avatar": "Professions/Business_Male_06",
+   "file": "Business_Male_06.glb",
+   "faces": 6950,
+   "facesLod": 2432,
+   "bones": 80,
+   "clips": {
+    "sit_type": 5.4,
+    "sit_idle": 12.067,
+    "talk": 12.067,
+    "listen": 12.067,
+    "idle": 11.067
+   },
+   "materials": [
+    "body",
+    "head"
+   ],
+   "bytes": 1534680,
+   "variants": {
+    "azul": "Business_Male_06_azul.webp"
+   },
+   "label": "camisa social branca, sem paletó",
+   "dark": false,
+   "variantLabels": {
+    "azul": "camisa social azul-clara, sem paletó"
+   }
+  },
+  "Male_Adult_03": {
+   "avatar": "Adults/Male_Adult_03",
+   "file": "Male_Adult_03.glb",
+   "faces": 6994,
+   "facesLod": 2447,
+   "bones": 80,
+   "clips": {
+    "sit_type": 5.4,
+    "sit_idle": 12.067,
+    "talk": 12.067,
+    "listen": 12.067,
+    "idle": 11.067
+   },
+   "materials": [
+    "body",
+    "head"
+   ],
+   "bytes": 1721768,
+   "variants": {
+    "branca": "Male_Adult_03_branca.webp",
+    "areia": "Male_Adult_03_areia.webp",
+    "areia_branca": "Male_Adult_03_areia_branca.webp"
+   },
+   "label": "blazer de tweed, camisa azul-clara",
+   "dark": false,
+   "variantLabels": {
+    "branca": "blazer de tweed, camisa branca",
+    "areia": "blazer areia, camisa azul-clara",
+    "areia_branca": "blazer areia, camisa branca"
+   }
+  },
+  "Business_Male_01": {
+   "avatar": "Professions/Business_Male_01",
+   "file": "Business_Male_01.glb",
+   "faces": 7435,
+   "facesLod": 2602,
+   "bones": 80,
+   "clips": {
+    "sit_type": 5.4,
+    "sit_idle": 12.067,
+    "talk": 12.067,
+    "listen": 12.067,
+    "idle": 11.067
+   },
+   "materials": [
+    "body",
+    "head",
+    "opacity"
+   ],
+   "bytes": 1559160,
+   "variants": {},
+   "label": "terno preto impecável, camisa branca, gravata grafite",
+   "dark": true,
+   "variantLabels": {},
+   "founder": true
+  }
+ },
+ "clips": {
+  "sit_type": {
+   "anim": "m_sit_table_idle_neutral_01",
+   "frames": [
+    740,
+    900
+   ],
+   "step": 2,
+   "typing": true
+  },
+  "sit_idle": {
+   "anim": "m_sit_table_breathe_01",
+   "frames": [
+    20,
+    380
+   ],
+   "step": 2,
+   "typing": false
+  },
+  "talk": {
+   "anim": "m_gestic_talk_neutral_01",
+   "frames": [
+    20,
+    380
+   ],
+   "step": 2,
+   "typing": false
+  },
+  "listen": {
+   "anim": "m_gestic_listen_neutral_01",
+   "frames": [
+    20,
+    380
+   ],
+   "step": 2,
+   "typing": false
+  },
+  "idle": {
+   "anim": "m_idle_neutral_01",
+   "frames": [
+    20,
+    350
+   ],
+   "step": 2,
+   "typing": false
+  }
+ },
+ "source": "Microsoft Rocketbox (MIT), ver vendor/rocketbox/README.md"
+}

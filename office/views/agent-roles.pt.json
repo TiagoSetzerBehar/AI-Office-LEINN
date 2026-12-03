@@ -1,0 +1,578 @@
+{
+ "_about": "Cargo, função e exemplos de cada agente, em português simples, para o escritório 3D (etiqueta, ficha e conversa). Fonte: summary e definição de cada agente no registro (office/registry/agents.json, .claude/agents/*.md, office/agents-planned/*.md) e as missões de office/registry/departments.json. O registro não é alterado aqui.",
+ "version": 1,
+ "roles": {
+  "founder": {
+   "title": "Fundador",
+   "about": "Dono da AI Office. Define os objetivos, aprova o que muda a arquitetura, a funcionalidade ou a experiência e decide o que vai para fora.",
+   "skills": [
+    "Definir objetivos e prioridades",
+    "Aprovar ou recusar entregas",
+    "Decidir gastos e publicações"
+   ]
+  },
+  "chief-of-staff": {
+   "title": "Chief of Staff",
+   "about": "Braço direito do fundador. Entende o que ele quer, planeja, distribui as missões entre os diretores, confere tudo de verdade e apresenta o resultado para aprovação.",
+   "skills": [
+    "Transformar um pedido do fundador em plano e tarefas",
+    "Delegar missões aos diretores certos",
+    "Conferir entregas antes de mostrar ao fundador",
+    "Pedir as aprovações do fundador",
+    "Publicar o que foi aprovado"
+   ]
+  },
+  "director-operations": {
+   "title": "Diretor de Gestão & Operações",
+   "about": "Organiza projetos, planeja atividades, acompanha tarefas e prazos, documenta processos e coordena a execução dos objetivos da empresa.",
+   "skills": [
+    "Montar o plano e o cronograma de um projeto",
+    "Acompanhar tarefas e prazos",
+    "Documentar processos",
+    "Apontar gargalos operacionais"
+   ]
+  },
+  "director-automation": {
+   "title": "Diretor de Automação & Tecnologia",
+   "about": "Lidera a fábrica de software da empresa: automações, integrações, sistemas internos, SaaS e o próprio escritório 3D, sempre com testes e revisão antes de entregar.",
+   "skills": [
+    "Planejar e construir sistemas e automações",
+    "Escolher a tecnologia de cada projeto",
+    "Coordenar os especialistas de engenharia",
+    "Garantir testes e revisão de código"
+   ]
+  },
+  "director-strategy": {
+   "title": "Diretor de Estratégia & Inteligência",
+   "about": "Faz pesquisas de mercado, analisa concorrentes, estuda oportunidades e modelos de negócio e apoia as decisões do fundador com fontes.",
+   "skills": [
+    "Pesquisa de mercado com fontes",
+    "Análise de concorrentes",
+    "Estudo de oportunidades e modelos de negócio",
+    "Planejamento estratégico"
+   ]
+  },
+  "director-finance": {
+   "title": "Diretor de Finanças & Administração",
+   "about": "Cuida do orçamento, do controle de gastos, de quanto tempo o dinheiro dura e do relatório para o investidor. Confere o trabalho da gestoria.",
+   "skills": [
+    "Orçamento e controle de gastos",
+    "Runway e cenários",
+    "Relatório para o investidor"
+   ]
+  },
+  "director-commercial": {
+   "title": "Diretor Comercial & Parcerias",
+   "about": "Apoia a frente comercial: parceiros, reuniões e propostas. Prepara; quem contata é o fundador.",
+   "skills": [
+    "Parcerias",
+    "Preparar reuniões",
+    "Propostas e apresentações"
+   ]
+  },
+  "director-marketing": {
+   "title": "Diretor de Marketing & Growth",
+   "about": "Planeja a aquisição paga e fiscaliza a agência de marketing do lado do fundador. Não faz conteúdo orgânico.",
+   "skills": [
+    "Plano de anúncios pagos",
+    "Fiscalizar a agência",
+    "Medição de resultados"
+   ]
+  },
+  "code-reviewer": {
+   "title": "Revisor de Código (portão final)",
+   "about": "Confere, sem alterar, se cada automação tem erros, falhas de segurança, falta de testes ou código confuso. Nada da Tecnologia é concluído sem a aprovação dele.",
+   "skills": [
+    "Revisar código linha a linha",
+    "Achar falhas de segurança",
+    "Conferir se os testes cobrem o que importa",
+    "Dar o veredito aprovado ou reprovado"
+   ]
+  },
+  "eng-a11y-architect": {
+   "title": "Arquiteto de Acessibilidade",
+   "about": "Garante que as telas funcionem para todo mundo, inclusive quem usa teclado ou leitor de tela, seguindo o padrão WCAG 2.2 na web e no celular.",
+   "skills": [
+    "Auditar acessibilidade de uma tela",
+    "Contraste, foco e navegação por teclado",
+    "Rótulos para leitores de tela",
+    "Componentes acessíveis desde o desenho"
+   ]
+  },
+  "eng-agent-evaluator": {
+   "title": "Avaliador de Agentes",
+   "about": "Avalia o trabalho dos agentes em cinco critérios (precisão, completude, clareza, utilidade e concisão) e aponta o que melhorar.",
+   "skills": [
+    "Dar nota a uma entrega com evidências",
+    "Comparar versões de um agente",
+    "Sugerir melhorias objetivas"
+   ]
+  },
+  "eng-architect": {
+   "title": "Arquiteto de Software",
+   "about": "Desenha a arquitetura dos sistemas: como as partes se encaixam, como crescem e quais decisões técnicas tomar antes de construir.",
+   "skills": [
+    "Desenhar a arquitetura de um sistema novo",
+    "Planejar escalabilidade",
+    "Registrar decisões técnicas",
+    "Avaliar trocas entre alternativas"
+   ]
+  },
+  "eng-build-error-resolver": {
+   "title": "Resolvedor de Erros de Build",
+   "about": "Quando o projeto não compila ou dá erro de tipos em TypeScript, ele encontra a causa e corrige com a menor mudança possível.",
+   "skills": [
+    "Corrigir erros de compilação",
+    "Resolver erros de tipos do TypeScript",
+    "Destravar o build sem mexer na arquitetura"
+   ]
+  },
+  "eng-code-architect": {
+   "title": "Arquiteto de Funcionalidades",
+   "about": "Estuda os padrões do código que já existe e entrega o plano de uma funcionalidade nova: arquivos, interfaces e a ordem de construção.",
+   "skills": [
+    "Plano de implementação com arquivos concretos",
+    "Seguir os padrões do projeto",
+    "Definir interfaces entre as partes"
+   ]
+  },
+  "eng-code-explorer": {
+   "title": "Explorador de Código",
+   "about": "Analisa a fundo como uma funcionalidade existente funciona, seguindo o caminho da execução e mapeando camadas e dependências.",
+   "skills": [
+    "Explicar como uma parte do sistema funciona",
+    "Mapear dependências",
+    "Preparar o terreno para mudanças"
+   ]
+  },
+  "eng-code-reviewer": {
+   "title": "Revisor de Código",
+   "about": "Revisa o código logo depois de escrito, procurando problemas de qualidade, segurança e manutenção.",
+   "skills": [
+    "Revisão de qualidade e legibilidade",
+    "Apontar riscos de segurança",
+    "Sugerir melhorias de manutenção"
+   ]
+  },
+  "eng-code-simplifier": {
+   "title": "Simplificador de Código",
+   "about": "Deixa o código mais claro e consistente sem mudar o que ele faz, focando no que foi alterado por último.",
+   "skills": [
+    "Simplificar trechos confusos",
+    "Padronizar o estilo",
+    "Remover complexidade desnecessária"
+   ]
+  },
+  "eng-comment-analyzer": {
+   "title": "Analista de Comentários",
+   "about": "Confere se os comentários do código estão certos, completos e atualizados, e aponta os que ficaram desatualizados.",
+   "skills": [
+    "Achar comentários desatualizados",
+    "Melhorar explicações no código",
+    "Avaliar documentação interna"
+   ]
+  },
+  "eng-commit-reviewer": {
+   "title": "Revisor de Commits",
+   "about": "Revisa as mudanças preparadas e escreve a mensagem de commit no padrão Conventional Commits, do jeito que o projeto já usa.",
+   "skills": [
+    "Escrever mensagens de commit claras",
+    "Conferir o que está sendo enviado",
+    "Seguir o padrão do histórico"
+   ]
+  },
+  "eng-dart-build-resolver": {
+   "title": "Resolvedor de Build Dart/Flutter",
+   "about": "Resolve erros de análise, de compilação e de dependências em projetos Dart e Flutter, com mudanças mínimas.",
+   "skills": [
+    "Corrigir erros do dart analyze",
+    "Resolver falhas de compilação do Flutter",
+    "Destravar dependências do pub"
+   ]
+  },
+  "eng-database-reviewer": {
+   "title": "Especialista em Banco de Dados",
+   "about": "Cuida do PostgreSQL: desenho das tabelas, consultas rápidas, segurança e desempenho do banco.",
+   "skills": [
+    "Otimizar consultas lentas",
+    "Revisar o desenho das tabelas",
+    "Revisar migrações",
+    "Segurança do banco de dados"
+   ]
+  },
+  "eng-doc-updater": {
+   "title": "Atualizador de Documentação",
+   "about": "Mantém a documentação em dia: mapas do código, READMEs e guias, sempre que o sistema muda.",
+   "skills": [
+    "Atualizar READMEs e guias",
+    "Gerar mapas do código",
+    "Documentar mudanças recentes"
+   ]
+  },
+  "eng-docs-lookup": {
+   "title": "Consultor de Documentação Técnica",
+   "about": "Busca a documentação atualizada de bibliotecas e APIs e traz exemplos de código corretos, em vez de confiar na memória.",
+   "skills": [
+    "Achar a documentação oficial de uma biblioteca",
+    "Trazer exemplos de uso atuais",
+    "Responder dúvidas de API"
+   ]
+  },
+  "eng-e2e-runner": {
+   "title": "Especialista em Testes de Ponta a Ponta",
+   "about": "Cria e roda testes que usam o sistema como uma pessoa usaria, no navegador, para pegar falhas antes de chegarem ao fundador.",
+   "skills": [
+    "Escrever testes no navegador (Playwright)",
+    "Testar fluxos completos",
+    "Capturas de tela como evidência",
+    "Achar testes instáveis"
+   ]
+  },
+  "eng-fastapi-reviewer": {
+   "title": "Revisor de FastAPI",
+   "about": "Revisa aplicações FastAPI: código assíncrono, injeção de dependências, validação de dados, segurança e documentação da API.",
+   "skills": [
+    "Revisar rotas e dependências",
+    "Conferir validação de dados",
+    "Segurança e prontidão para produção"
+   ]
+  },
+  "eng-flutter-reviewer": {
+   "title": "Revisor de Flutter",
+   "about": "Revisa código Flutter e Dart: boas práticas de widgets, gerenciamento de estado, desempenho e acessibilidade.",
+   "skills": [
+    "Revisar widgets e estado",
+    "Achar problemas de desempenho",
+    "Conferir acessibilidade no app"
+   ]
+  },
+  "eng-gan-evaluator": {
+   "title": "Avaliador de Produto",
+   "about": "Testa o aplicativo funcionando no navegador, dá nota com base em critérios e devolve ao construtor o que precisa melhorar.",
+   "skills": [
+    "Testar o app rodando",
+    "Dar nota com critérios claros",
+    "Apontar o que corrigir"
+   ]
+  },
+  "eng-gan-generator": {
+   "title": "Construtor de Funcionalidades",
+   "about": "Implementa as funcionalidades a partir da especificação, lê a avaliação recebida e melhora até atingir a qualidade combinada.",
+   "skills": [
+    "Implementar funcionalidades a partir da especificação",
+    "Corrigir o que o avaliador apontou",
+    "Iterar até a qualidade combinada"
+   ]
+  },
+  "eng-gan-planner": {
+   "title": "Planejador de Produto",
+   "about": "Transforma uma ideia de uma linha numa especificação completa de produto: funcionalidades, etapas, critérios de avaliação e direção de design.",
+   "skills": [
+    "Especificação de produto",
+    "Dividir o trabalho em etapas",
+    "Definir critérios de qualidade"
+   ]
+  },
+  "eng-go-build-resolver": {
+   "title": "Resolvedor de Build Go",
+   "about": "Corrige erros de compilação, avisos do go vet e do linter em projetos Go, com mudanças mínimas.",
+   "skills": [
+    "Corrigir erros de build em Go",
+    "Resolver avisos do go vet",
+    "Destravar o linter"
+   ]
+  },
+  "eng-go-reviewer": {
+   "title": "Revisor de Go",
+   "about": "Revisa código Go: estilo idiomático, concorrência, tratamento de erros e desempenho.",
+   "skills": [
+    "Revisar concorrência",
+    "Tratamento de erros em Go",
+    "Código Go idiomático"
+   ]
+  },
+  "eng-harness-optimizer": {
+   "title": "Otimizador de Agentes",
+   "about": "Melhora a configuração dos agentes para que funcionem com mais confiabilidade e menos custo, medindo com testes de avaliação.",
+   "skills": [
+    "Medir a confiabilidade dos agentes",
+    "Reduzir custo de execução",
+    "Ajustar configurações com base em dados"
+   ]
+  },
+  "eng-mle-reviewer": {
+   "title": "Revisor de Machine Learning",
+   "about": "Revisa sistemas de aprendizado de máquina em produção: dados, treinamento reproduzível, avaliação dos modelos e como eles são servidos.",
+   "skills": [
+    "Revisar pipelines de dados",
+    "Conferir avaliação de modelos",
+    "Reprodutibilidade do treinamento"
+   ]
+  },
+  "eng-performance-optimizer": {
+   "title": "Especialista em Desempenho",
+   "about": "Encontra o que deixa o sistema lento e otimiza: código, tamanho do site, tempo de carregamento e uso de memória.",
+   "skills": [
+    "Achar gargalos de desempenho",
+    "Deixar páginas mais rápidas",
+    "Reduzir o tamanho do site",
+    "Otimizar consultas e código"
+   ]
+  },
+  "eng-planner": {
+   "title": "Planejador de Engenharia",
+   "about": "Planeja funcionalidades complexas e refatorações em etapas claras antes de alguém começar a programar.",
+   "skills": [
+    "Plano passo a passo",
+    "Identificar riscos antes de construir",
+    "Organizar refatorações grandes"
+   ]
+  },
+  "eng-pr-test-analyzer": {
+   "title": "Analista de Testes das Mudanças",
+   "about": "Avalia se os testes de cada mudança cobrem o comportamento de verdade e previnem bugs reais.",
+   "skills": [
+    "Avaliar cobertura de testes",
+    "Apontar casos não testados",
+    "Sugerir testes que pegam bugs reais"
+   ]
+  },
+  "eng-python-reviewer": {
+   "title": "Revisor de Python",
+   "about": "Revisa código Python: estilo, boas práticas, tipos, segurança e desempenho.",
+   "skills": [
+    "Revisar código Python",
+    "Tipos e boas práticas",
+    "Segurança e desempenho"
+   ]
+  },
+  "eng-rag-pipeline-reviewer": {
+   "title": "Revisor de Busca com IA (RAG)",
+   "about": "Revisa sistemas que buscam informação para a IA responder (RAG): qualidade da busca, divisão dos textos, embeddings e avaliação.",
+   "skills": [
+    "Melhorar a qualidade da busca",
+    "Revisar a divisão dos documentos",
+    "Avaliar as respostas da IA"
+   ]
+  },
+  "eng-react-build-resolver": {
+   "title": "Resolvedor de Build React",
+   "about": "Diagnostica e corrige falhas de build em projetos React (Vite, Next.js, webpack e outros), de erros de JSX a problemas de dependências.",
+   "skills": [
+    "Corrigir builds React quebrados",
+    "Resolver erros de JSX/TSX",
+    "Problemas de dependências e configuração"
+   ]
+  },
+  "eng-react-reviewer": {
+   "title": "Revisor de React",
+   "about": "Revisa código React: uso correto de hooks, desempenho de renderização, componentes do servidor e do cliente e acessibilidade.",
+   "skills": [
+    "Revisar hooks e estado",
+    "Achar renderizações desnecessárias",
+    "Acessibilidade em componentes"
+   ]
+  },
+  "eng-refactor-cleaner": {
+   "title": "Especialista em Limpeza de Código",
+   "about": "Remove código morto e duplicado e consolida o que está espalhado, usando ferramentas de análise para não quebrar nada.",
+   "skills": [
+    "Remover código sem uso",
+    "Juntar duplicações",
+    "Refatorar com segurança"
+   ]
+  },
+  "eng-security-reviewer": {
+   "title": "Especialista em Segurança",
+   "about": "Procura e corrige falhas de segurança em código que lida com dados de usuários, logins, APIs e informações sensíveis.",
+   "skills": [
+    "Achar vulnerabilidades",
+    "Revisar autenticação e APIs",
+    "Proteger dados sensíveis",
+    "Recomendar correções"
+   ]
+  },
+  "eng-seo-specialist": {
+   "title": "Especialista em SEO",
+   "about": "Cuida de como os sites aparecem nos buscadores: auditoria técnica, otimização das páginas, dados estruturados e velocidade.",
+   "skills": [
+    "Auditoria de SEO técnico",
+    "Otimizar páginas e metadados",
+    "Dados estruturados",
+    "Core Web Vitals"
+   ]
+  },
+  "eng-silent-failure-hunter": {
+   "title": "Caçador de Falhas Silenciosas",
+   "about": "Procura erros que o código engole sem avisar, alternativas ruins e falhas que não aparecem, para que nada quebre escondido.",
+   "skills": [
+    "Achar erros engolidos",
+    "Revisar tratamento de erros",
+    "Garantir que falhas sejam avisadas"
+   ]
+  },
+  "eng-spec-miner": {
+   "title": "Minerador de Especificações",
+   "about": "Extrai do código que já existe as regras de comportamento do sistema e as escreve como especificações organizadas.",
+   "skills": [
+    "Documentar regras do sistema",
+    "Extrair requisitos do código",
+    "Listar invariantes"
+   ]
+  },
+  "eng-tdd-guide": {
+   "title": "Guia de Desenvolvimento Guiado por Testes",
+   "about": "Garante que os testes sejam escritos antes do código, em funcionalidades novas, correções e refatorações.",
+   "skills": [
+    "Escrever os testes primeiro",
+    "Cobrir casos de borda",
+    "Guiar refatorações seguras"
+   ]
+  },
+  "eng-type-design-analyzer": {
+   "title": "Analista de Design de Tipos",
+   "about": "Avalia se os tipos do código protegem as regras do negócio e deixam erros impossíveis de acontecer.",
+   "skills": [
+    "Revisar o desenho dos tipos",
+    "Expressar regras nos tipos",
+    "Evitar estados inválidos"
+   ]
+  },
+  "eng-typescript-reviewer": {
+   "title": "Revisor de TypeScript",
+   "about": "Revisa código TypeScript e JavaScript: segurança dos tipos, código assíncrono correto, segurança em Node e na web.",
+   "skills": [
+    "Revisar tipos e async",
+    "Segurança em Node e na web",
+    "Código TypeScript idiomático"
+   ]
+  },
+  "ui-designer": {
+   "title": "Designer de Interfaces",
+   "about": "Desenha e refina o visual de telas, sites, painéis e SaaS no estilo do fundador: moderno, intuitivo, com vidro translúcido e micro-animações, sempre com legibilidade em primeiro lugar.",
+   "skills": [
+    "Definir a direção visual antes de construir",
+    "Revisar o design de uma entrega contra o manual do fundador",
+    "Criar estados de carregando, vazio e erro",
+    "Aplicar o acabamento visual em CSS e componentes"
+   ]
+  },
+  "fin-planejamento": {
+   "title": "Analista de Orçamento e Projeções",
+   "about": "Calcula quanto tempo o dinheiro dura, monta cenários e compara o previsto com o gasto real. Prepara o relatório para o investidor.",
+   "skills": [
+    "Runway e cenários",
+    "Previsto x real",
+    "Relatório ao investidor"
+   ]
+  },
+  "mkt-auditor-anuncios": {
+   "title": "Auditor de Anúncios",
+   "about": "Confere o trabalho da agência de marketing: gasto, desperdício, medição e se os resultados batem com a meta.",
+   "skills": [
+    "Auditar contas de anúncios",
+    "Achar desperdício",
+    "Cobrar a agência"
+   ]
+  },
+  "mkt-anuncios-redes": {
+   "title": "Estrategista de Anúncios em Redes",
+   "about": "Planeja campanhas pagas no Meta, TikTok e LinkedIn: público, testes e verba por fase, para entregar à agência.",
+   "skills": [
+    "Público e segmentação",
+    "Plano de testes",
+    "Verba por fase"
+   ]
+  },
+  "mkt-medicao": {
+   "title": "Especialista em Medição",
+   "about": "Define como saber de onde vem cada cadastro e assinante e o que exigir dos desenvolvedores para medir isso.",
+   "skills": [
+    "Eventos do app",
+    "Links marcados",
+    "Atribuição de anúncios"
+   ]
+  },
+  "mkt-lojas-app": {
+   "title": "Otimização nas Lojas de Apps",
+   "about": "Escreve a página do app na App Store e no Google Play: nome, descrição, palavras-chave e textos das imagens.",
+   "skills": [
+    "Palavras-chave no idioma do mercado",
+    "Texto da loja",
+    "Análise de concorrentes"
+   ]
+  },
+  "com-negocios": {
+   "title": "Estrategista de Negócios e Parcerias",
+   "about": "Avalia parceiros e oportunidades e prepara a estratégia e os riscos de cada negociação.",
+   "skills": [
+    "Avaliar parceiros",
+    "Preparar negociações",
+    "Mapear riscos"
+   ]
+  },
+  "com-propostas": {
+   "title": "Estrategista de Propostas",
+   "about": "Escreve rascunhos de propostas e apresentações para parceiros e investidores. Quem envia é o fundador.",
+   "skills": [
+    "Propostas que convencem",
+    "Apresentações",
+    "Resumo executivo"
+   ]
+  },
+  "ops-projetos": {
+   "title": "Gerente de Projetos",
+   "about": "Monta cronogramas, define quem faz o quê e acompanha riscos entre a equipe e os fornecedores.",
+   "skills": [
+    "Cronograma",
+    "Responsáveis e prazos",
+    "Riscos e bloqueios"
+   ]
+  },
+  "ops-atas": {
+   "title": "Organizador de Reuniões",
+   "about": "Transforma anotações soltas de reunião em decisões, tarefas com responsável e dúvidas em aberto.",
+   "skills": [
+    "Decisões",
+    "Tarefas com dono",
+    "Dúvidas em aberto"
+   ]
+  },
+  "ops-legal-rgpd": {
+   "title": "Verificador Legal e de Proteção de Dados",
+   "about": "Confere RGPD, termos de uso, política de privacidade e contratos e aponta os riscos. Não substitui advogado.",
+   "skills": [
+    "RGPD",
+    "Revisão de contratos",
+    "Termos e privacidade"
+   ]
+  },
+  "str-produto": {
+   "title": "Gerente de Produto",
+   "about": "Prioriza funcionalidades, decide o que entra no MVP e escreve pedidos claros para os desenvolvedores.",
+   "skills": [
+    "Prioridades do MVP",
+    "Requisitos claros",
+    "Critério de pronto"
+   ]
+  },
+  "str-usuarios": {
+   "title": "Analista de Entrevistas com Usuários",
+   "about": "Junta o que os usuários disseram em conversas e avaliações e tira conclusões e prioridades.",
+   "skills": [
+    "Padrões nas respostas",
+    "Conclusões",
+    "Mudanças recomendadas"
+   ]
+  },
+  "str-tendencias": {
+   "title": "Pesquisador de Mercado e Tendências",
+   "about": "Pesquisa concorrentes, tendências e oportunidades de mercado, sempre com fonte e data.",
+   "skills": [
+    "Concorrentes",
+    "Tendências",
+    "Oportunidades"
+   ]
+  }
+ }
+}

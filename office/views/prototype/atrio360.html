@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI Office · átrio em 360° (render Cycles, só para comparação)</title>
+<style>
+  :root { --panel: rgba(18, 18, 20, 0.82); --line: rgba(255, 255, 255, 0.12); --text: #f2eee8; --muted: #b9b2a7; --warm: #f3b26b; }
+  html, body { margin: 0; height: 100%; background: #0b0b0d; color: var(--text); font: 14px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; overflow: hidden; }
+  #c { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; }
+  #c:active { cursor: grabbing; }
+  .title { position: fixed; left: 16px; top: 14px; padding: 10px 14px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; backdrop-filter: blur(10px); max-width: min(460px, calc(100vw - 32px)); }
+  .title h1 { margin: 0; font-size: 15px; font-weight: 600; }
+  .title p { margin: 3px 0 0; color: var(--muted); font-size: 12.5px; }
+  .title a { color: var(--warm); }
+  .bar { position: fixed; left: 50%; bottom: max(14px, env(safe-area-inset-bottom)); transform: translateX(-50%); display: flex; gap: 6px; padding: 6px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+  .bar button { appearance: none; border: 0; background: transparent; color: var(--text); padding: 9px 13px; border-radius: 8px; font: inherit; cursor: pointer; min-height: 40px; }
+  .bar button:hover { background: rgba(255, 255, 255, 0.07); }
+  .bar button:focus-visible { outline: 2px solid var(--warm); outline-offset: 2px; }
+  #loading { position: fixed; inset: 0; display: grid; place-items: center; color: var(--muted); }
+  body.clean .title, body.clean .bar { display: none; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+</script>
+</head>
+<body>
+<canvas id="c" aria-label="Panorama 360° do átrio, renderizado no Blender (Cycles)"></canvas>
+<div id="loading">Carregando o panorama…</div>
+<header class="title">
+  <h1>Átrio em 360° · render Cycles</h1>
+  <p>Imagem pré-renderizada no Blender, à altura de uma pessoa, só para comparar com o 3D ao vivo. Arraste para olhar, role para aproximar. O escritório interativo é a <a href="phase1b.html">página 3D</a>.</p>
+</header>
+<nav class="bar" aria-label="Direções">
+  <button data-look="0">Escada e Direção</button>
+  <button data-look="180">Entrada</button>
+  <button data-look="-70">Automação</button>
+  <button data-look="80">Dados &amp; IA</button>
+</nav>
+<script type="module">
+import * as THREE from 'three';
+const ASSET = 'phase1b/';
+const qs = new URLSearchParams(location.search);
+if (qs.has('clean')) document.body.classList.add('clean');
+const canvas = document.getElementById('c');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.NoToneMapping;            // a imagem já sai do Blender com AgX (Medium High Contrast)
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(+(qs.get('fov') || 70), innerWidth / innerHeight, 0.1, 10);
+const tex = await new THREE.TextureLoader().loadAsync(ASSET + 'atrio360.jpg');
+tex.colorSpace = THREE.SRGBColorSpace;
+tex.mapping = THREE.EquirectangularReflectionMapping;
+tex.anisotropy = 8;
+scene.background = tex;
+document.getElementById('loading').remove();
+// o centro da imagem é a direção da câmera do modo Andar (escada e Direção)
+const view = { lon: +(qs.get('lon') || 0), lat: +(qs.get('lat') || 0), target: null };
+function apply() {
+  view.lat = Math.max(-85, Math.min(85, view.lat));
+  const phi = THREE.MathUtils.degToRad(90 - view.lat), th = THREE.MathUtils.degToRad(view.lon);
+  camera.lookAt(Math.sin(phi) * Math.cos(th), Math.cos(phi), Math.sin(phi) * Math.sin(th));
+}
+let drag = null;
+canvas.addEventListener('pointerdown', (e) => { drag = { x: e.clientX, y: e.clientY, lon: view.lon, lat: view.lat }; canvas.setPointerCapture(e.pointerId); view.target = null; });
+canvas.addEventListener('pointermove', (e) => { if (!drag) return; const k = camera.fov / innerHeight; view.lon = drag.lon - (e.clientX - drag.x) * k; view.lat = drag.lat + (e.clientY - drag.y) * k; });
+canvas.addEventListener('pointerup', () => { drag = null; });
+canvas.addEventListener('wheel', (e) => { e.preventDefault(); camera.fov = Math.max(30, Math.min(100, camera.fov + e.deltaY * 0.04)); camera.updateProjectionMatrix(); }, { passive: false });
+document.querySelectorAll('[data-look]').forEach((b) => b.addEventListener('click', () => { view.target = +b.dataset.look; }));
+addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') view.lon -= 5; if (e.key === 'ArrowRight') view.lon += 5; if (e.key === 'ArrowUp') view.lat += 5; if (e.key === 'ArrowDown') view.lat -= 5; });
+addEventListener('resize', () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); });
+renderer.setAnimationLoop(() => {
+  if (view.target !== null) { const d = ((view.target - view.lon + 540) % 360) - 180; view.lon += d * 0.08; if (Math.abs(d) < 0.1) view.target = null; }
+  apply();
+  renderer.render(scene, camera);
+});
+window.__pano = { set: (lon, lat, fov) => { view.lon = lon; view.lat = lat; view.target = null; camera.fov = fov; camera.updateProjectionMatrix(); } };
+</script>
+</body>
+</html>

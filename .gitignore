@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+*.tmp
+.DS_Store
+.claude/settings.local.json
+office/views/prototype/publish/site/
+__pycache__/
+dist/

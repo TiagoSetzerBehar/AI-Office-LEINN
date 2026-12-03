@@ -1,0 +1,115 @@
+{
+  "departments": [
+    {
+      "id": "operations",
+      "name": "Gestão & Operações",
+      "status": "active",
+      "priority": 1,
+      "director": "director-operations",
+      "mission": "Organizar projetos, planejar atividades, acompanhar tarefas e prazos, documentar processos, identificar problemas operacionais e coordenar a execução dos objetivos.",
+      "out_of_scope": []
+    },
+    {
+      "id": "automation",
+      "name": "Automação & Tecnologia",
+      "status": "active",
+      "priority": 2,
+      "director": "director-automation",
+      "mission": "Desenvolver automações, integrar ferramentas e APIs, criar sistemas internos, otimizar processos e construir soluções tecnológicas para os negócios.",
+      "out_of_scope": [
+        "Código de produto feito por outra equipe (só com pedido explícito do fundador)"
+      ],
+      "quality_gate": "code-reviewer",
+      "rooms": [
+        {
+          "id": "produto",
+          "name": "Produto & Planejamento",
+          "purpose": "Avaliar se vale a pena, definir o sistema e planejar"
+        },
+        {
+          "id": "arquitetura",
+          "name": "Arquitetura & Integrações",
+          "purpose": "Desenho técnico, integrações e APIs"
+        },
+        {
+          "id": "design",
+          "name": "Design & UX/UI",
+          "purpose": "Interfaces, experiência, acessibilidade e SEO"
+        },
+        {
+          "id": "desenvolvimento",
+          "name": "Desenvolvimento (Core)",
+          "purpose": "Construir, corrigir builds e refatorar"
+        },
+        {
+          "id": "ia-dados",
+          "name": "IA & Dados",
+          "purpose": "Modelos, agentes, RAG e banco de dados"
+        },
+        {
+          "id": "revisao",
+          "name": "Revisão de Código",
+          "purpose": "Revisão por tecnologia"
+        },
+        {
+          "id": "qualidade",
+          "name": "Qualidade & Verificação",
+          "purpose": "Testes, desempenho e o portão final de qualidade"
+        },
+        {
+          "id": "seguranca",
+          "name": "Segurança & Acessos",
+          "purpose": "Vulnerabilidades e falhas silenciosas"
+        },
+        {
+          "id": "docs",
+          "name": "Documentação & Conhecimento",
+          "purpose": "Documentação e consulta técnica"
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "name": "Estratégia & Inteligência",
+      "status": "active",
+      "priority": 3,
+      "director": "director-strategy",
+      "mission": "Pesquisas de mercado, análises de concorrentes, estudos de oportunidades, modelos de negócio, planejamento estratégico e apoio às decisões.",
+      "out_of_scope": []
+    },
+    {
+      "id": "finance",
+      "name": "Finanças & Administração",
+      "status": "active",
+      "priority": 4,
+      "director": "director-finance",
+      "mission": "Orçamentos, despesas, fluxo de caixa, burn rate, runway, projeções financeiras, documentos administrativos e acompanhamento financeiro.",
+      "out_of_scope": [
+        "Movimentar dinheiro ou contratar serviços sem aprovação do fundador"
+      ]
+    },
+    {
+      "id": "commercial",
+      "name": "Comercial & Business Development",
+      "status": "active",
+      "priority": 5,
+      "director": "director-commercial",
+      "mission": "Pesquisar potenciais clientes e parceiros, identificar oportunidades comerciais, estruturar propostas, organizar negociações e acompanhar relacionamentos.",
+      "out_of_scope": [
+        "Enviar mensagens ou propostas a terceiros sem aprovação do fundador"
+      ]
+    },
+    {
+      "id": "marketing",
+      "name": "Marketing & Growth",
+      "status": "active",
+      "priority": 6,
+      "director": "director-marketing",
+      "mission": "Estratégias de aquisição, campanhas pagas, posicionamento, análise de mercado, conversão, estratégias de lançamento e acompanhamento de resultados.",
+      "out_of_scope": [
+        "Produção de conteúdo orgânico para redes sociais",
+        "Publicar campanhas ou gastar verba sem aprovação do fundador"
+      ]
+    }
+  ]
+}

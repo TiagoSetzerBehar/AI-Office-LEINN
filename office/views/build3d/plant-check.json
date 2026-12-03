@@ -1,0 +1,674 @@
+{
+ "gap_m": 0.03,
+ "objects": [
+  {
+   "name": "anthurium_botany_01.007",
+   "parts": 10,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "anthurium_botany_01.008",
+   "parts": 10,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "anthurium_botany_01.009",
+   "parts": 10,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "anthurium_botany_01.010",
+   "parts": 10,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "calathea_orbifolia_01",
+   "parts": 10,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "calathea_orbifolia_01.001",
+   "parts": 10,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "desk_lamp_arm_01",
+   "parts": 198,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "desk_lamp_arm_01.001",
+   "parts": 198,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "desk_lamp_arm_01.002",
+   "parts": 198,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "desk_lamp_arm_01.003",
+   "parts": 198,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "desk_lamp_arm_01.004",
+   "parts": 198,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "desk_lamp_arm_01.005",
+   "parts": 198,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "desk_lamp_arm_01.006",
+   "parts": 198,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "desk_lamp_arm_01.007",
+   "parts": 198,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "desk_lamp_arm_01.008",
+   "parts": 198,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "desk_lamp_arm_01.009",
+   "parts": 198,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "desk_lamp_arm_01.010",
+   "parts": 198,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "desk_lamp_arm_01.011",
+   "parts": 198,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "desk_lamp_arm_01.012",
+   "parts": 198,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "desk_lamp_arm_01.013",
+   "parts": 198,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_11_cards",
+   "parts": 110,
+   "floating": 30,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_11_wood",
+   "parts": 5,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_12_cards",
+   "parts": 110,
+   "floating": 32,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_12_wood",
+   "parts": 5,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_13_cards",
+   "parts": 110,
+   "floating": 28,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_13_wood",
+   "parts": 5,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_14_cards",
+   "parts": 110,
+   "floating": 29,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_14_wood",
+   "parts": 5,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_15_cards",
+   "parts": 110,
+   "floating": 33,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_15_wood",
+   "parts": 5,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_16_cards",
+   "parts": 110,
+   "floating": 24,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_16_wood",
+   "parts": 5,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_17_cards",
+   "parts": 110,
+   "floating": 31,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_17_wood",
+   "parts": 5,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_18_cards",
+   "parts": 110,
+   "floating": 26,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_18_wood",
+   "parts": 5,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_19_cards",
+   "parts": 110,
+   "floating": 40,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_19_wood",
+   "parts": 5,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_1_cards",
+   "parts": 110,
+   "floating": 32,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_1_wood",
+   "parts": 5,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_20_cards",
+   "parts": 110,
+   "floating": 41,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_20_wood",
+   "parts": 5,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_2_cards",
+   "parts": 110,
+   "floating": 24,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_2_wood",
+   "parts": 5,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_3_cards",
+   "parts": 110,
+   "floating": 29,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_3_wood",
+   "parts": 5,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_4_cards",
+   "parts": 110,
+   "floating": 31,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_4_wood",
+   "parts": 5,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_5_cards",
+   "parts": 110,
+   "floating": 28,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_5_wood",
+   "parts": 5,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_6_cards",
+   "parts": 110,
+   "floating": 31,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_6_wood",
+   "parts": 5,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_7_cards",
+   "parts": 110,
+   "floating": 31,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_7_wood",
+   "parts": 5,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_8_cards",
+   "parts": 110,
+   "floating": 28,
+   "floating_big": 0
+  },
+  {
+   "name": "exttree_8_wood",
+   "parts": 5,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "fern_02.005",
+   "parts": 20,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "fern_02.006",
+   "parts": 20,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "fern_02.007",
+   "parts": 20,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "fern_02.008",
+   "parts": 20,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "fern_02.009",
+   "parts": 20,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "modern_arm_chair_01",
+   "parts": 119,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "modern_arm_chair_01.001",
+   "parts": 119,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "modern_arm_chair_01.002",
+   "parts": 119,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "modern_arm_chair_01.003",
+   "parts": 119,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "modern_arm_chair_01.004",
+   "parts": 119,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "modern_arm_chair_01.005",
+   "parts": 119,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "modern_arm_chair_01.006",
+   "parts": 119,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "modern_arm_chair_01.007",
+   "parts": 119,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "pachira_aquatica_01",
+   "parts": 20,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "pachira_aquatica_01.002",
+   "parts": 20,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "pachira_aquatica_01.003",
+   "parts": 20,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "pachira_aquatica_01.005",
+   "parts": 20,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "pachira_aquatica_01.006",
+   "parts": 20,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "potted_plant_01.001",
+   "parts": 854,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "potted_plant_01.004",
+   "parts": 854,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "potted_plant_02",
+   "parts": 606,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "potted_plant_02.004",
+   "parts": 606,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "potted_plant_02.005",
+   "parts": 606,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "shrub_02.006",
+   "parts": 91,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "shrub_02.007",
+   "parts": 91,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "shrub_02.008",
+   "parts": 91,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "shrub_02.009",
+   "parts": 91,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "shrub_02.010",
+   "parts": 91,
+   "floating": 0,
+   "floating_big": 0
+  },
+  {
+   "name": "tree_leaves",
+   "parts": 10690,
+   "floating": 1188,
+   "floating_big": 0
+  },
+  {
+   "name": "tree_wood",
+   "parts": 105,
+   "floating": 0,
+   "floating_big": 0
+  }
+ ],
+ "floating": [],
+ "stretched": {
+  "potted_plant_01": 0.0,
+  "pachira_aquatica_01": 0.0,
+  "potted_plant_02": 0.0,
+  "anthurium_botany_01": 0.001,
+  "shrub_02": 0.0,
+  "desk_lamp_arm_01": 0.003,
+  "calathea_orbifolia_01": 0.0,
+  "fern_02": 0.001,
+  "modern_arm_chair_01": 0.0
+ },
+ "lonely_leaves": {
+  "exttree_11_cards": {
+   "leaves": 110,
+   "lonely": 0,
+   "examples": []
+  },
+  "exttree_12_cards": {
+   "leaves": 110,
+   "lonely": 0,
+   "examples": []
+  },
+  "exttree_13_cards": {
+   "leaves": 110,
+   "lonely": 0,
+   "examples": []
+  },
+  "exttree_14_cards": {
+   "leaves": 110,
+   "lonely": 0,
+   "examples": []
+  },
+  "exttree_15_cards": {
+   "leaves": 110,
+   "lonely": 0,
+   "examples": []
+  },
+  "exttree_16_cards": {
+   "leaves": 110,
+   "lonely": 0,
+   "examples": []
+  },
+  "exttree_17_cards": {
+   "leaves": 110,
+   "lonely": 0,
+   "examples": []
+  },
+  "exttree_18_cards": {
+   "leaves": 110,
+   "lonely": 0,
+   "examples": []
+  },
+  "exttree_19_cards": {
+   "leaves": 110,
+   "lonely": 0,
+   "examples": []
+  },
+  "exttree_1_cards": {
+   "leaves": 110,
+   "lonely": 0,
+   "examples": []
+  },
+  "exttree_20_cards": {
+   "leaves": 110,
+   "lonely": 0,
+   "examples": []
+  },
+  "exttree_2_cards": {
+   "leaves": 110,
+   "lonely": 0,
+   "examples": []
+  },
+  "exttree_3_cards": {
+   "leaves": 110,
+   "lonely": 0,
+   "examples": []
+  },
+  "exttree_4_cards": {
+   "leaves": 110,
+   "lonely": 0,
+   "examples": []
+  },
+  "exttree_5_cards": {
+   "leaves": 110,
+   "lonely": 0,
+   "examples": []
+  },
+  "exttree_6_cards": {
+   "leaves": 110,
+   "lonely": 0,
+   "examples": []
+  },
+  "exttree_7_cards": {
+   "leaves": 110,
+   "lonely": 0,
+   "examples": []
+  },
+  "exttree_8_cards": {
+   "leaves": 110,
+   "lonely": 0,
+   "examples": []
+  },
+  "tree_leaves": {
+   "leaves": 10690,
+   "lonely": 0,
+   "examples": []
+  }
+ },
+ "decim": {
+  "potted_plant_01": 0.3,
+  "pachira_aquatica_01": 0.5,
+  "potted_plant_02": 0.4,
+  "anthurium_botany_01": 0.08,
+  "shrub_02": 0.15,
+  "desk_lamp_arm_01": 0.08,
+  "calathea_orbifolia_01": 0.4,
+  "fern_02": 0.25,
+  "modern_arm_chair_01": 0.4
+ },
+ "tree_leaf_min_z": 1.8,
+ "floating_big_total": 0,
+ "plants_glb_raw_sha256": "5d78befe74ed664725f1ca30a87aacd30dfb7b6a59227948df88503b98b52044",
+ "plants_glb_sha256": "3c70ade0a758b60064deae7185280df20cca2eb90cc8fa6d5f807580aefa96f6",
+ "plants_glb": "office/views/prototype/phase1b/plants.glb (quantizado por glb_quantize.py)",
+ "floating_small_by_object": {
+  "exttree_11_cards": 30,
+  "exttree_12_cards": 32,
+  "exttree_13_cards": 28,
+  "exttree_14_cards": 29,
+  "exttree_15_cards": 33,
+  "exttree_16_cards": 24,
+  "exttree_17_cards": 31,
+  "exttree_18_cards": 26,
+  "exttree_19_cards": 40,
+  "exttree_1_cards": 32,
+  "exttree_20_cards": 41,
+  "exttree_2_cards": 24,
+  "exttree_3_cards": 29,
+  "exttree_4_cards": 31,
+  "exttree_5_cards": 28,
+  "exttree_6_cards": 31,
+  "exttree_7_cards": 31,
+  "exttree_8_cards": 28,
+  "tree_leaves": 1188
+ },
+ "criterios": {
+  "parte_solta": "parte de malha (8+ vértices) a mais de gap_m de qualquer outra geometria",
+  "planta_inteira": "vértices mais baixos a mais de gap_m de um apoio (vaso, terra, piso), salvo base enterrada",
+  "raio": "planta da Poly Haven com algo a mais de 1,5 m da origem (variantes do arquivo)",
+  "folha_sem_vizinha": "losango da copa sem outra folha a 0,2 m (cartões das árvores de fora: 1 m)",
+  "malha_esticada": "modelo reduzido maior que o original em mais de 2 cm"
+ }
+}

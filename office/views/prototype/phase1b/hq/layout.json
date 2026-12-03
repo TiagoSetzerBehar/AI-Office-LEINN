@@ -1,0 +1,1554 @@
+{
+ "version": 1,
+ "units": "m",
+ "axes": "x = leste, y = norte (fundo, lado da Direção), z = altura; mesmo referencial do trecho (build_phase1b.py)",
+ "source": {
+  "departments": 6,
+  "rooms": 25,
+  "desks": 65,
+  "people": 45,
+  "agents": 44
+ },
+ "params": {
+  "ring": 3,
+  "alameda": 4,
+  "street": 2.4,
+  "techCorridor": 3,
+  "deptDepth": 8,
+  "techDepth": 8.5,
+  "midDepth": 9,
+  "northMin": 5.5,
+  "supportMax": 6,
+  "dirW": 6,
+  "minRoomW": 7.5,
+  "areaPerDesk": 8,
+  "featureArea": 4,
+  "zoneMinLen": 18,
+  "reserveMin": 3,
+  "loungeMinW": 14,
+  "stretchCap": 1.5,
+  "minExpansion": 3,
+  "heights": {
+   "atrium": 8.4,
+   "mezzanine": 4.2,
+   "roomClear": 3.65,
+   "wingSlab": 4.2,
+   "partitions": 3
+  }
+ },
+ "building": {
+  "rect": {
+   "x0": -35,
+   "y0": -47.9,
+   "x1": 35,
+   "y1": 18.7
+  },
+  "width": 70,
+  "depth": 66.6,
+  "floors": [
+   {
+    "id": "terreo",
+    "name": "Térreo",
+    "z": 0,
+    "clear_height": 3.65,
+    "note": "alas com laje a 4,2 m; salas com pé-direito livre de 3,65 m (como as do trecho)"
+   },
+   {
+    "id": "mezanino",
+    "name": "Mezanino (só no coração)",
+    "z": 4.2,
+    "note": "Direção e estar; átrio com pé-direito duplo de 8,4 m"
+   }
+  ],
+  "area_ground": 4662,
+  "area_mezzanine": 351.64,
+  "area_total": 5013.64,
+  "corridors": {
+   "principal": 4,
+   "anel": 3,
+   "tecnologia": 3,
+   "ruas": 2.4
+  },
+  "desks_now": 65,
+  "desks_room_to_grow": 60
+ },
+ "core": {
+  "rect": {
+   "x0": -14,
+   "y0": -12.5,
+   "x1": 14,
+   "y1": 10
+  },
+  "name": "Coração (trecho atual, preservado)",
+  "heights": {
+   "atrium": 8.4,
+   "mezzanine": 4.2
+  },
+  "mezzanine": {
+   "z": 4.2,
+   "polygon": [
+    [
+     -14,
+     -6.5
+    ],
+    [
+     -6.3,
+     -6.5
+    ],
+    [
+     -5.91,
+     -6.45
+    ],
+    [
+     -5.55,
+     -6.3
+    ],
+    [
+     -5.24,
+     -6.06
+    ],
+    [
+     -5,
+     -5.75
+    ],
+    [
+     -4.85,
+     -5.39
+    ],
+    [
+     -4.8,
+     -5
+    ],
+    [
+     -4.8,
+     0.4
+    ],
+    [
+     -4.73,
+     0.92
+    ],
+    [
+     -4.53,
+     1.4
+    ],
+    [
+     -4.21,
+     1.81
+    ],
+    [
+     -3.8,
+     2.13
+    ],
+    [
+     -3.32,
+     2.33
+    ],
+    [
+     -2.8,
+     2.4
+    ],
+    [
+     3,
+     2.4
+    ],
+    [
+     3.46,
+     2.49
+    ],
+    [
+     3.85,
+     2.75
+    ],
+    [
+     4.11,
+     3.14
+    ],
+    [
+     4.2,
+     3.6
+    ],
+    [
+     6.4,
+     3.6
+    ],
+    [
+     6.4,
+     -4
+    ],
+    [
+     6.4,
+     -4
+    ],
+    [
+     6.45,
+     -4.39
+    ],
+    [
+     6.6,
+     -4.75
+    ],
+    [
+     6.84,
+     -5.06
+    ],
+    [
+     7.15,
+     -5.3
+    ],
+    [
+     7.51,
+     -5.45
+    ],
+    [
+     7.9,
+     -5.5
+    ],
+    [
+     14,
+     -5.5
+    ],
+    [
+     14,
+     10
+    ],
+    [
+     -14,
+     10
+    ]
+   ],
+   "area": 351.64
+  },
+  "features": [
+   {
+    "id": "atrio",
+    "name": "Átrio (pé-direito duplo de 8,4 m)",
+    "kind": "atrium"
+   },
+   {
+    "id": "canteiro",
+    "name": "Canteiro com a árvore",
+    "kind": "tree",
+    "x": -0.4,
+    "y": -1.5,
+    "r": 2
+   },
+   {
+    "id": "logo",
+    "name": "Logo \"AI Office\" (visto de cima)",
+    "kind": "logo",
+    "x": -0.4,
+    "y": -1.5
+   },
+   {
+    "id": "escada",
+    "name": "Escada para o mezanino",
+    "kind": "stair",
+    "polygon": [
+     [
+      6.41,
+      3.2
+     ],
+     [
+      4.69,
+      4
+     ],
+     [
+      2.12,
+      -1.52
+     ],
+     [
+      3.84,
+      -2.32
+     ]
+    ]
+   },
+   {
+    "id": "lounge-atrio",
+    "name": "Lounge do átrio (sofás, mesas de centro, poltronas)",
+    "kind": "lounge",
+    "rect": {
+     "x0": -5.4,
+     "y0": -8,
+     "x1": -0.4,
+     "y1": -4.4
+    }
+   },
+   {
+    "id": "totem",
+    "name": "Totem de sinalização",
+    "kind": "totem",
+    "x": 2.1,
+    "y": -8.4
+   },
+   {
+    "id": "bancada",
+    "name": "Bancada coletiva sob o mezanino",
+    "kind": "bench",
+    "x": -2.4,
+    "y": 7
+   },
+   {
+    "id": "estar-mezanino",
+    "name": "Estar do mezanino (sofá, poltronas)",
+    "kind": "lounge",
+    "floor": "mezanino",
+    "x": -9,
+    "y": -2.8
+   }
+  ],
+  "rooms": [
+   "automation/desenvolvimento",
+   "automation/ia-dados",
+   "direcao"
+  ],
+  "free_rooms": []
+ },
+ "zones": [
+  {
+   "id": "dep:operations",
+   "department": "operations",
+   "name": "Gestão & Operações",
+   "status": "active",
+   "light": "normal",
+   "badge": null,
+   "color": "#45c4b0",
+   "placement": "coluna oeste, faixa 3 (do sul para o norte)",
+   "rect": {
+    "x0": -35,
+    "y0": 8.3,
+    "x1": -17,
+    "y1": 16.3
+   },
+   "rooms": [
+    "operations/diretor",
+    "operations/equipe"
+   ],
+   "reserve": {
+    "x0": -35,
+    "y0": 8.3,
+    "x1": -30.5,
+    "y1": 16.3
+   },
+   "sign": {
+    "x": -18.6,
+    "y": 17.5,
+    "text": "Gestão & Operações",
+    "sub": "1 agente(s)",
+    "badge": null
+   }
+  },
+  {
+   "id": "dep:automation",
+   "department": "automation",
+   "name": "Automação & Tecnologia",
+   "status": "active",
+   "light": "normal",
+   "badge": null,
+   "color": "#5d9bff",
+   "placement": "ala sul (a maior), com salas também no coração",
+   "rect": {
+    "x0": -32.6,
+    "y0": -45.5,
+    "x1": 32.6,
+    "y1": -28.5
+   },
+   "rooms": [
+    "automation/produto",
+    "automation/arquitetura",
+    "automation/diretor",
+    "automation/design",
+    "automation/revisao",
+    "automation/qualidade",
+    "automation/seguranca",
+    "automation/docs"
+   ],
+   "core_rooms": [
+    "automation/desenvolvimento",
+    "automation/ia-dados"
+   ],
+   "reserve": null,
+   "sign": {
+    "x": 0,
+    "y": -27,
+    "text": "Automação & Tecnologia",
+    "sub": "41 agentes",
+    "hero": true,
+    "badge": null
+   }
+  },
+  {
+   "id": "dep:strategy",
+   "department": "strategy",
+   "name": "Estratégia & Inteligência",
+   "status": "active",
+   "light": "normal",
+   "badge": null,
+   "color": "#f0a35e",
+   "placement": "coluna oeste, faixa 2 (do sul para o norte)",
+   "rect": {
+    "x0": -35,
+    "y0": -2.1,
+    "x1": -17,
+    "y1": 5.9
+   },
+   "rooms": [
+    "strategy/diretor",
+    "strategy/equipe"
+   ],
+   "reserve": {
+    "x0": -35,
+    "y0": -2.1,
+    "x1": -30.5,
+    "y1": 5.9
+   },
+   "sign": {
+    "x": -18.6,
+    "y": 7.1,
+    "text": "Estratégia & Inteligência",
+    "sub": "1 agente(s)",
+    "badge": null
+   }
+  },
+  {
+   "id": "dep:finance",
+   "department": "finance",
+   "name": "Finanças & Administração",
+   "status": "planned",
+   "light": "baixa",
+   "badge": "em breve",
+   "color": "#7bcf7f",
+   "placement": "coluna oeste, faixa 1 (do sul para o norte)",
+   "rect": {
+    "x0": -35,
+    "y0": -12.5,
+    "x1": -17,
+    "y1": -4.5
+   },
+   "rooms": [
+    "finance/diretor",
+    "finance/equipe"
+   ],
+   "reserve": {
+    "x0": -35,
+    "y0": -12.5,
+    "x1": -30.5,
+    "y1": -4.5
+   },
+   "sign": {
+    "x": -18.6,
+    "y": -3.3,
+    "text": "Finanças & Administração",
+    "sub": "Departamento planejado",
+    "badge": "em breve"
+   }
+  },
+  {
+   "id": "dep:commercial",
+   "department": "commercial",
+   "name": "Comercial & Business Development",
+   "status": "planned",
+   "light": "baixa",
+   "badge": "em breve",
+   "color": "#ff7f6e",
+   "placement": "coluna leste, faixa 3 (do sul para o norte)",
+   "rect": {
+    "x0": 17,
+    "y0": 8.3,
+    "x1": 35,
+    "y1": 16.3
+   },
+   "rooms": [
+    "commercial/diretor",
+    "commercial/equipe"
+   ],
+   "reserve": {
+    "x0": 30.5,
+    "y0": 8.3,
+    "x1": 35,
+    "y1": 16.3
+   },
+   "sign": {
+    "x": 18.6,
+    "y": 17.5,
+    "text": "Comercial & Business Development",
+    "sub": "Departamento planejado",
+    "badge": "em breve"
+   }
+  },
+  {
+   "id": "dep:marketing",
+   "department": "marketing",
+   "name": "Marketing & Growth",
+   "status": "planned",
+   "light": "baixa",
+   "badge": "em breve",
+   "color": "#f46fb0",
+   "placement": "coluna leste, faixa 2 (do sul para o norte)",
+   "rect": {
+    "x0": 17,
+    "y0": -2.1,
+    "x1": 35,
+    "y1": 5.9
+   },
+   "rooms": [
+    "marketing/diretor",
+    "marketing/equipe"
+   ],
+   "reserve": {
+    "x0": 30.5,
+    "y0": -2.1,
+    "x1": 35,
+    "y1": 5.9
+   },
+   "sign": {
+    "x": 18.6,
+    "y": 7.1,
+    "text": "Marketing & Growth",
+    "sub": "Departamento planejado",
+    "badge": "em breve"
+   }
+  }
+ ],
+ "rooms": [
+  {
+   "id": "direcao",
+   "name": "Direção",
+   "department": null,
+   "kind": "board",
+   "floor": "mezanino",
+   "zone": "direcao",
+   "in_core": true,
+   "rect": {
+    "x0": -3.6,
+    "y0": 2.7,
+    "x1": 4.3,
+    "y1": 8.6
+   },
+   "w": 7.9,
+   "d": 5.9,
+   "area": 46.61,
+   "desks": 0,
+   "people": 2,
+   "status": "active",
+   "light": "normal",
+   "color": "#f3b664",
+   "identity": "Mesa de reunião de nogueira (12 lugares), painel da missão, sofás, plantas"
+  },
+  {
+   "id": "automation/desenvolvimento",
+   "name": "Desenvolvimento (Core)",
+   "department": "automation",
+   "kind": "team",
+   "floor": "terreo",
+   "zone": "dep:automation",
+   "in_core": true,
+   "rect": {
+    "x0": -13.6,
+    "y0": -6,
+    "x1": -5.3,
+    "y1": 1.6
+   },
+   "w": 8.3,
+   "d": 7.6,
+   "area": 63.08,
+   "desks": 8,
+   "people": 7,
+   "status": "active",
+   "light": "normal",
+   "color": "#5d9bff",
+   "identity": "3 monitores com código, 2 racks de servidores, painel de pipeline",
+   "core_slot": "west",
+   "label_today": "Automação & Tecnologia"
+  },
+  {
+   "id": "automation/ia-dados",
+   "name": "IA & Dados",
+   "aka": "Dados & IA",
+   "department": "automation",
+   "kind": "team",
+   "floor": "terreo",
+   "zone": "dep:automation",
+   "in_core": true,
+   "rect": {
+    "x0": 7.1,
+    "y0": -5.1,
+    "x1": 13.6,
+    "y1": 2.4
+   },
+   "w": 6.5,
+   "d": 7.5,
+   "area": 48.75,
+   "desks": 6,
+   "people": 5,
+   "status": "active",
+   "light": "normal",
+   "color": "#5d9bff",
+   "identity": "4 racks de GPUs azul-roxo e tela de gráficos",
+   "core_slot": "east",
+   "label_today": "Dados & IA"
+  },
+  {
+   "id": "finance/diretor",
+   "name": "Sala do diretor",
+   "department": "finance",
+   "kind": "director",
+   "floor": "terreo",
+   "zone": "dep:finance",
+   "in_core": false,
+   "rect": {
+    "x0": -23,
+    "y0": -12.5,
+    "x1": -17,
+    "y1": -4.5
+   },
+   "w": 6,
+   "d": 8,
+   "area": 48,
+   "desks": 1,
+   "people": 0,
+   "status": "planned",
+   "light": "baixa",
+   "color": "#7bcf7f",
+   "identity": "Piso de madeira, mesa de nogueira, painel ripado, tapete, 2 poltronas, estante, luminária"
+  },
+  {
+   "id": "finance/equipe",
+   "name": "Equipe",
+   "department": "finance",
+   "kind": "team",
+   "floor": "terreo",
+   "zone": "dep:finance",
+   "in_core": false,
+   "rect": {
+    "x0": -30.5,
+    "y0": -12.5,
+    "x1": -23,
+    "y1": -4.5
+   },
+   "w": 7.5,
+   "d": 8,
+   "area": 60,
+   "desks": 2,
+   "people": 0,
+   "status": "planned",
+   "light": "baixa",
+   "color": "#7bcf7f",
+   "identity": "Mesas prontas e parede para o quadro do departamento"
+  },
+  {
+   "id": "strategy/diretor",
+   "name": "Sala do diretor",
+   "department": "strategy",
+   "kind": "director",
+   "floor": "terreo",
+   "zone": "dep:strategy",
+   "in_core": false,
+   "rect": {
+    "x0": -23,
+    "y0": -2.1,
+    "x1": -17,
+    "y1": 5.9
+   },
+   "w": 6,
+   "d": 8,
+   "area": 48,
+   "desks": 1,
+   "people": 1,
+   "status": "active",
+   "light": "normal",
+   "color": "#f0a35e",
+   "identity": "Piso de madeira, mesa de nogueira, painel ripado, tapete, 2 poltronas, estante, luminária"
+  },
+  {
+   "id": "strategy/equipe",
+   "name": "Equipe",
+   "department": "strategy",
+   "kind": "team",
+   "floor": "terreo",
+   "zone": "dep:strategy",
+   "in_core": false,
+   "rect": {
+    "x0": -30.5,
+    "y0": -2.1,
+    "x1": -23,
+    "y1": 5.9
+   },
+   "w": 7.5,
+   "d": 8,
+   "area": 60,
+   "desks": 2,
+   "people": 0,
+   "status": "active",
+   "light": "normal",
+   "color": "#f0a35e",
+   "identity": "Parede com gráfico"
+  },
+  {
+   "id": "operations/diretor",
+   "name": "Sala do diretor",
+   "department": "operations",
+   "kind": "director",
+   "floor": "terreo",
+   "zone": "dep:operations",
+   "in_core": false,
+   "rect": {
+    "x0": -23,
+    "y0": 8.3,
+    "x1": -17,
+    "y1": 16.3
+   },
+   "w": 6,
+   "d": 8,
+   "area": 48,
+   "desks": 1,
+   "people": 1,
+   "status": "active",
+   "light": "normal",
+   "color": "#45c4b0",
+   "identity": "Piso de madeira, mesa de nogueira, painel ripado, tapete, 2 poltronas, estante, luminária"
+  },
+  {
+   "id": "operations/equipe",
+   "name": "Equipe",
+   "department": "operations",
+   "kind": "team",
+   "floor": "terreo",
+   "zone": "dep:operations",
+   "in_core": false,
+   "rect": {
+    "x0": -30.5,
+    "y0": 8.3,
+    "x1": -23,
+    "y1": 16.3
+   },
+   "w": 7.5,
+   "d": 8,
+   "area": 60,
+   "desks": 2,
+   "people": 0,
+   "status": "active",
+   "light": "normal",
+   "color": "#45c4b0",
+   "identity": "Quadro kanban na parede"
+  },
+  {
+   "id": "comum/lounge",
+   "name": "Café & Lounge",
+   "department": null,
+   "kind": "common",
+   "floor": "terreo",
+   "zone": "comum",
+   "in_core": false,
+   "rect": {
+    "x0": 17,
+    "y0": -12.5,
+    "x1": 35,
+    "y1": -4.5
+   },
+   "w": 18,
+   "d": 8,
+   "area": 144,
+   "desks": 0,
+   "people": 0,
+   "status": "active",
+   "light": "normal",
+   "color": "#c9b38c",
+   "identity": "Balcão de nogueira com máquina de café, banquetas, sofás e poltronas"
+  },
+  {
+   "id": "marketing/diretor",
+   "name": "Sala do diretor",
+   "department": "marketing",
+   "kind": "director",
+   "floor": "terreo",
+   "zone": "dep:marketing",
+   "in_core": false,
+   "rect": {
+    "x0": 17,
+    "y0": -2.1,
+    "x1": 23,
+    "y1": 5.9
+   },
+   "w": 6,
+   "d": 8,
+   "area": 48,
+   "desks": 1,
+   "people": 0,
+   "status": "planned",
+   "light": "baixa",
+   "color": "#f46fb0",
+   "identity": "Piso de madeira, mesa de nogueira, painel ripado, tapete, 2 poltronas, estante, luminária"
+  },
+  {
+   "id": "marketing/equipe",
+   "name": "Equipe",
+   "department": "marketing",
+   "kind": "team",
+   "floor": "terreo",
+   "zone": "dep:marketing",
+   "in_core": false,
+   "rect": {
+    "x0": 23,
+    "y0": -2.1,
+    "x1": 30.5,
+    "y1": 5.9
+   },
+   "w": 7.5,
+   "d": 8,
+   "area": 60,
+   "desks": 2,
+   "people": 0,
+   "status": "planned",
+   "light": "baixa",
+   "color": "#f46fb0",
+   "identity": "Mesas prontas e parede para o quadro do departamento"
+  },
+  {
+   "id": "commercial/diretor",
+   "name": "Sala do diretor",
+   "department": "commercial",
+   "kind": "director",
+   "floor": "terreo",
+   "zone": "dep:commercial",
+   "in_core": false,
+   "rect": {
+    "x0": 17,
+    "y0": 8.3,
+    "x1": 23,
+    "y1": 16.3
+   },
+   "w": 6,
+   "d": 8,
+   "area": 48,
+   "desks": 1,
+   "people": 0,
+   "status": "planned",
+   "light": "baixa",
+   "color": "#ff7f6e",
+   "identity": "Piso de madeira, mesa de nogueira, painel ripado, tapete, 2 poltronas, estante, luminária"
+  },
+  {
+   "id": "commercial/equipe",
+   "name": "Equipe",
+   "department": "commercial",
+   "kind": "team",
+   "floor": "terreo",
+   "zone": "dep:commercial",
+   "in_core": false,
+   "rect": {
+    "x0": 23,
+    "y0": 8.3,
+    "x1": 30.5,
+    "y1": 16.3
+   },
+   "w": 7.5,
+   "d": 8,
+   "area": 60,
+   "desks": 2,
+   "people": 0,
+   "status": "planned",
+   "light": "baixa",
+   "color": "#ff7f6e",
+   "identity": "Mesas prontas e parede para o quadro do departamento"
+  },
+  {
+   "id": "comum/criacao",
+   "name": "Sala de Criação",
+   "department": null,
+   "kind": "common",
+   "floor": "terreo",
+   "zone": "comum",
+   "in_core": false,
+   "rect": {
+    "x0": -14,
+    "y0": -25.5,
+    "x1": -4.67,
+    "y1": -16.5
+   },
+   "w": 9.33,
+   "d": 9,
+   "area": 83.97,
+   "desks": 0,
+   "people": 0,
+   "status": "active",
+   "light": "normal",
+   "color": "#c9b38c",
+   "identity": "Quadro branco com post-its, mesa redonda e pufes"
+  },
+  {
+   "id": "comum/reunioes",
+   "name": "Salas de Reunião",
+   "department": null,
+   "kind": "common",
+   "floor": "terreo",
+   "zone": "comum",
+   "in_core": false,
+   "rect": {
+    "x0": -4.67,
+    "y0": -25.5,
+    "x1": 4.67,
+    "y1": -16.5
+   },
+   "w": 9.34,
+   "d": 9,
+   "area": 84.06,
+   "desks": 0,
+   "people": 0,
+   "status": "active",
+   "light": "normal",
+   "color": "#c9b38c",
+   "identity": "Mesa longa, 8 cadeiras e tela na parede"
+  },
+  {
+   "id": "comum/projetos",
+   "name": "Projetos (portfólio)",
+   "department": null,
+   "kind": "common",
+   "floor": "terreo",
+   "zone": "comum",
+   "in_core": false,
+   "rect": {
+    "x0": 4.67,
+    "y0": -25.5,
+    "x1": 14,
+    "y1": -16.5
+   },
+   "w": 9.33,
+   "d": 9,
+   "area": 83.97,
+   "desks": 0,
+   "people": 0,
+   "status": "active",
+   "light": "normal",
+   "color": "#c9b38c",
+   "identity": "Painel com os projetos ativos reais (até 6)"
+  },
+  {
+   "id": "automation/produto",
+   "name": "Produto & Planejamento",
+   "department": "automation",
+   "kind": "team",
+   "floor": "terreo",
+   "zone": "dep:automation",
+   "in_core": false,
+   "rect": {
+    "x0": -25.5,
+    "y0": -37,
+    "x1": -14.25,
+    "y1": -28.5
+   },
+   "w": 11.25,
+   "d": 8.5,
+   "area": 95.63,
+   "desks": 4,
+   "people": 3,
+   "status": "active",
+   "light": "normal",
+   "color": "#5d9bff",
+   "identity": "Kanban na parede e mesa colaborativa"
+  },
+  {
+   "id": "automation/arquitetura",
+   "name": "Arquitetura & Integrações",
+   "department": "automation",
+   "kind": "team",
+   "floor": "terreo",
+   "zone": "dep:automation",
+   "in_core": false,
+   "rect": {
+    "x0": -14.25,
+    "y0": -37,
+    "x1": -3,
+    "y1": -28.5
+   },
+   "w": 11.25,
+   "d": 8.5,
+   "area": 95.63,
+   "desks": 4,
+   "people": 3,
+   "status": "active",
+   "light": "normal",
+   "color": "#5d9bff",
+   "identity": "Diagrama de arquitetura e telas azuis"
+  },
+  {
+   "id": "automation/diretor",
+   "name": "Sala do diretor",
+   "department": "automation",
+   "kind": "director",
+   "floor": "terreo",
+   "zone": "dep:automation",
+   "in_core": false,
+   "rect": {
+    "x0": -3,
+    "y0": -37,
+    "x1": 3,
+    "y1": -28.5
+   },
+   "w": 6,
+   "d": 8.5,
+   "area": 51,
+   "desks": 1,
+   "people": 1,
+   "status": "active",
+   "light": "normal",
+   "color": "#5d9bff",
+   "identity": "Piso de madeira, mesa de nogueira, painel ripado, tapete, 2 poltronas, estante, luminária"
+  },
+  {
+   "id": "automation/design",
+   "name": "Design & UX/UI",
+   "department": "automation",
+   "kind": "team",
+   "floor": "terreo",
+   "zone": "dep:automation",
+   "in_core": false,
+   "rect": {
+    "x0": 3,
+    "y0": -37,
+    "x1": 14.25,
+    "y1": -28.5
+   },
+   "w": 11.25,
+   "d": 8.5,
+   "area": 95.63,
+   "desks": 3,
+   "people": 2,
+   "status": "active",
+   "light": "normal",
+   "color": "#5d9bff",
+   "identity": "Monitores largos rosa e roxo, mesa de desenho e mural"
+  },
+  {
+   "id": "automation/revisao",
+   "name": "Revisão de Código",
+   "department": "automation",
+   "kind": "team",
+   "floor": "terreo",
+   "zone": "dep:automation",
+   "in_core": false,
+   "rect": {
+    "x0": -25.12,
+    "y0": -45.5,
+    "x1": -8.62,
+    "y1": -37
+   },
+   "w": 16.5,
+   "d": 8.5,
+   "area": 140.25,
+   "desks": 11,
+   "people": 10,
+   "status": "active",
+   "light": "normal",
+   "color": "#5d9bff",
+   "identity": "Telas com diffs verde/vermelho e painel de PRs"
+  },
+  {
+   "id": "automation/qualidade",
+   "name": "Qualidade & Verificação",
+   "department": "automation",
+   "kind": "team",
+   "floor": "terreo",
+   "zone": "dep:automation",
+   "in_core": false,
+   "rect": {
+    "x0": -8.62,
+    "y0": -45.5,
+    "x1": 2.63,
+    "y1": -37
+   },
+   "w": 11.25,
+   "d": 8.5,
+   "area": 95.63,
+   "desks": 7,
+   "people": 6,
+   "status": "active",
+   "light": "normal",
+   "color": "#5d9bff",
+   "identity": "Painel de testes verdes"
+  },
+  {
+   "id": "automation/seguranca",
+   "name": "Segurança & Acessos",
+   "department": "automation",
+   "kind": "team",
+   "floor": "terreo",
+   "zone": "dep:automation",
+   "in_core": false,
+   "rect": {
+    "x0": 2.63,
+    "y0": -45.5,
+    "x1": 13.88,
+    "y1": -37
+   },
+   "w": 11.25,
+   "d": 8.5,
+   "area": 95.63,
+   "desks": 3,
+   "people": 2,
+   "status": "active",
+   "light": "normal",
+   "color": "#5d9bff",
+   "identity": "Luz fria e monitor com escudo"
+  },
+  {
+   "id": "automation/docs",
+   "name": "Documentação & Conhecimento",
+   "department": "automation",
+   "kind": "team",
+   "floor": "terreo",
+   "zone": "dep:automation",
+   "in_core": false,
+   "rect": {
+    "x0": 13.88,
+    "y0": -45.5,
+    "x1": 25.13,
+    "y1": -37
+   },
+   "w": 11.25,
+   "d": 8.5,
+   "area": 95.62,
+   "desks": 3,
+   "people": 2,
+   "status": "active",
+   "light": "normal",
+   "color": "#5d9bff",
+   "identity": "Estantes e poltrona de leitura"
+  }
+ ],
+ "circulation": [
+  {
+   "id": "rua-oeste-1",
+   "kind": "rua",
+   "name": "Rua oeste 1",
+   "width": 2.4,
+   "rect": {
+    "x0": -35,
+    "y0": -4.5,
+    "x1": -17,
+    "y1": -2.1
+   }
+  },
+  {
+   "id": "rua-oeste-2",
+   "kind": "rua",
+   "name": "Rua oeste 2",
+   "width": 2.4,
+   "rect": {
+    "x0": -35,
+    "y0": 5.9,
+    "x1": -17,
+    "y1": 8.3
+   }
+  },
+  {
+   "id": "rua-oeste-3",
+   "kind": "rua",
+   "name": "Rua oeste 3",
+   "width": 2.4,
+   "rect": {
+    "x0": -35,
+    "y0": 16.3,
+    "x1": -17,
+    "y1": 18.7
+   }
+  },
+  {
+   "id": "rua-leste-1",
+   "kind": "rua",
+   "name": "Rua leste 1",
+   "width": 2.4,
+   "rect": {
+    "x0": 17,
+    "y0": -4.5,
+    "x1": 35,
+    "y1": -2.1
+   }
+  },
+  {
+   "id": "rua-leste-2",
+   "kind": "rua",
+   "name": "Rua leste 2",
+   "width": 2.4,
+   "rect": {
+    "x0": 17,
+    "y0": 5.9,
+    "x1": 35,
+    "y1": 8.3
+   }
+  },
+  {
+   "id": "rua-leste-3",
+   "kind": "rua",
+   "name": "Rua leste 3",
+   "width": 2.4,
+   "rect": {
+    "x0": 17,
+    "y0": 16.3,
+    "x1": 35,
+    "y1": 18.7
+   }
+  },
+  {
+   "id": "anel-oeste",
+   "kind": "eixo",
+   "name": "Eixo oeste (anel do coração)",
+   "width": 3,
+   "rect": {
+    "x0": -17,
+    "y0": -12.5,
+    "x1": -14,
+    "y1": 18.7
+   }
+  },
+  {
+   "id": "anel-leste",
+   "kind": "eixo",
+   "name": "Eixo leste (anel do coração)",
+   "width": 3,
+   "rect": {
+    "x0": 14,
+    "y0": -12.5,
+    "x1": 17,
+    "y1": 18.7
+   }
+  },
+  {
+   "id": "anel-norte",
+   "kind": "corredor",
+   "name": "Corredor norte (atrás da Direção)",
+   "width": 3,
+   "rect": {
+    "x0": -14,
+    "y0": 10,
+    "x1": 14,
+    "y1": 13
+   }
+  },
+  {
+   "id": "alameda",
+   "kind": "alameda",
+   "name": "Alameda (eixo principal, de entrada a entrada)",
+   "width": 4,
+   "rect": {
+    "x0": -35,
+    "y0": -16.5,
+    "x1": 35,
+    "y1": -12.5
+   }
+  },
+  {
+   "id": "eixo-sul-oeste",
+   "kind": "eixo",
+   "name": "Passagem oeste para a Tecnologia",
+   "width": 3,
+   "rect": {
+    "x0": -17,
+    "y0": -25.5,
+    "x1": -14,
+    "y1": -16.5
+   }
+  },
+  {
+   "id": "eixo-sul-leste",
+   "kind": "eixo",
+   "name": "Passagem leste para a Tecnologia",
+   "width": 3,
+   "rect": {
+    "x0": 14,
+    "y0": -25.5,
+    "x1": 17,
+    "y1": -16.5
+   }
+  },
+  {
+   "id": "corredor-tecnologia",
+   "kind": "corredor",
+   "name": "Corredor da Tecnologia",
+   "width": 3,
+   "rect": {
+    "x0": -35,
+    "y0": -28.5,
+    "x1": 35,
+    "y1": -25.5
+   }
+  },
+  {
+   "id": "galeria-sul",
+   "kind": "rua",
+   "name": "Galeria sul",
+   "width": 2.4,
+   "rect": {
+    "x0": -35,
+    "y0": -47.9,
+    "x1": 35,
+    "y1": -45.5
+   }
+  },
+  {
+   "id": "passagem-oeste",
+   "kind": "rua",
+   "name": "Passagem da ponta oeste",
+   "width": 2.4,
+   "rect": {
+    "x0": -35,
+    "y0": -45.5,
+    "x1": -32.6,
+    "y1": -28.5
+   }
+  },
+  {
+   "id": "passagem-leste",
+   "kind": "rua",
+   "name": "Passagem da ponta leste",
+   "width": 2.4,
+   "rect": {
+    "x0": 32.6,
+    "y0": -45.5,
+    "x1": 35,
+    "y1": -28.5
+   }
+  }
+ ],
+ "support": [
+  {
+   "id": "apoio-norte",
+   "name": "Apoio: sanitários, copa e sala técnica",
+   "rect": {
+    "x0": -14,
+    "y0": 13,
+    "x1": 14,
+    "y1": 18.7
+   }
+  },
+  {
+   "id": "apoio-sul",
+   "name": "Apoio: sanitários e copa",
+   "rect": {
+    "x0": -35,
+    "y0": -25.5,
+    "x1": -17,
+    "y1": -16.5
+   }
+  },
+  {
+   "id": "recepcao",
+   "name": "Recepção e espera (junto à entrada principal)",
+   "rect": {
+    "x0": 17,
+    "y0": -25.5,
+    "x1": 35,
+    "y1": -16.5
+   }
+  }
+ ],
+ "expansion": [
+  {
+   "id": "reserva-finance",
+   "name": "Reserva da zona Finanças & Administração: a equipe cresce aqui",
+   "rect": {
+    "x0": -35,
+    "y0": -12.5,
+    "x1": -30.5,
+    "y1": -4.5
+   },
+   "area": 36,
+   "desks_capacity": 4,
+   "inside": true,
+   "for": "finance",
+   "kind": "reserva"
+  },
+  {
+   "id": "reserva-strategy",
+   "name": "Reserva da zona Estratégia & Inteligência: a equipe cresce aqui",
+   "rect": {
+    "x0": -35,
+    "y0": -2.1,
+    "x1": -30.5,
+    "y1": 5.9
+   },
+   "area": 36,
+   "desks_capacity": 4,
+   "inside": true,
+   "for": "strategy",
+   "kind": "reserva"
+  },
+  {
+   "id": "reserva-operations",
+   "name": "Reserva da zona Gestão & Operações: a equipe cresce aqui",
+   "rect": {
+    "x0": -35,
+    "y0": 8.3,
+    "x1": -30.5,
+    "y1": 16.3
+   },
+   "area": 36,
+   "desks_capacity": 4,
+   "inside": true,
+   "for": "operations",
+   "kind": "reserva"
+  },
+  {
+   "id": "reserva-marketing",
+   "name": "Reserva da zona Marketing & Growth: a equipe cresce aqui",
+   "rect": {
+    "x0": 30.5,
+    "y0": -2.1,
+    "x1": 35,
+    "y1": 5.9
+   },
+   "area": 36,
+   "desks_capacity": 4,
+   "inside": true,
+   "for": "marketing",
+   "kind": "reserva"
+  },
+  {
+   "id": "reserva-commercial",
+   "name": "Reserva da zona Comercial & Business Development: a equipe cresce aqui",
+   "rect": {
+    "x0": 30.5,
+    "y0": 8.3,
+    "x1": 35,
+    "y1": 16.3
+   },
+   "area": 36,
+   "desks_capacity": 4,
+   "inside": true,
+   "for": "commercial",
+   "kind": "reserva"
+  },
+  {
+   "id": "exp-ala-1-oeste",
+   "name": "Expansão da Automação & Tecnologia: novas salas",
+   "rect": {
+    "x0": -32.6,
+    "y0": -37,
+    "x1": -25.5,
+    "y1": -28.5
+   },
+   "area": 60.35,
+   "desks_capacity": 7,
+   "inside": true,
+   "for": "automation"
+  },
+  {
+   "id": "exp-ala-1-leste",
+   "name": "Expansão da Automação & Tecnologia: novas salas",
+   "rect": {
+    "x0": 14.25,
+    "y0": -37,
+    "x1": 32.6,
+    "y1": -28.5
+   },
+   "area": 155.98,
+   "desks_capacity": 19,
+   "inside": true,
+   "for": "automation"
+  },
+  {
+   "id": "exp-ala-2-oeste",
+   "name": "Expansão da Automação & Tecnologia: novas salas",
+   "rect": {
+    "x0": -32.6,
+    "y0": -45.5,
+    "x1": -25.12,
+    "y1": -37
+   },
+   "area": 63.58,
+   "desks_capacity": 7,
+   "inside": true,
+   "for": "automation"
+  },
+  {
+   "id": "exp-ala-2-leste",
+   "name": "Expansão da Automação & Tecnologia: novas salas",
+   "rect": {
+    "x0": 25.13,
+    "y0": -45.5,
+    "x1": 32.6,
+    "y1": -37
+   },
+   "area": 63.5,
+   "desks_capacity": 7,
+   "inside": true,
+   "for": "automation"
+  },
+  {
+   "id": "terreno-norte",
+   "name": "Terreno de expansão: o prédio cresce para o norte, uma faixa por departamento novo",
+   "rect": {
+    "x0": -35,
+    "y0": 18.7,
+    "x1": 35,
+    "y1": 29.1
+   },
+   "area": 728,
+   "desks_capacity": 36,
+   "inside": false
+  }
+ ],
+ "entrances": [
+  {
+   "id": "entrada-oeste",
+   "name": "Entrada oeste",
+   "x": -35,
+   "y": -14.5
+  },
+  {
+   "id": "entrada-leste",
+   "name": "Entrada principal (leste) e recepção",
+   "x": 35,
+   "y": -14.5
+  }
+ ],
+ "totem": {
+  "x": 2.1,
+  "y": -8.4,
+  "entries": [
+   {
+    "label": "Direção",
+    "target": "direcao"
+   },
+   {
+    "label": "Gestão & Operações",
+    "target": "dep:operations",
+    "badge": null
+   },
+   {
+    "label": "Automação & Tecnologia",
+    "target": "dep:automation",
+    "badge": null
+   },
+   {
+    "label": "Estratégia & Inteligência",
+    "target": "dep:strategy",
+    "badge": null
+   },
+   {
+    "label": "Finanças & Administração",
+    "target": "dep:finance",
+    "badge": "em breve"
+   },
+   {
+    "label": "Comercial & Business Development",
+    "target": "dep:commercial",
+    "badge": "em breve"
+   },
+   {
+    "label": "Marketing & Growth",
+    "target": "dep:marketing",
+    "badge": "em breve"
+   },
+   {
+    "label": "Áreas comuns",
+    "target": "comum"
+   },
+   {
+    "label": "Pessoas e salas",
+    "target": "diretorio"
+   }
+  ]
+ },
+ "warnings": []
+}

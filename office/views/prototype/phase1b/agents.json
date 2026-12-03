@@ -1,0 +1,3196 @@
+{
+ "generated_at": "2026-12-03T13:10:52.389Z",
+ "departments": [
+  {
+   "id": "operations",
+   "name": "Gestão & Operações",
+   "status": "active",
+   "mission": "Organizar projetos, planejar atividades, acompanhar tarefas e prazos, documentar processos, identificar problemas operacionais e coordenar a execução dos objetivos.",
+   "topics": [
+    "Organizar projetos",
+    "Planejar atividades",
+    "Acompanhar tarefas e prazos",
+    "Documentar processos"
+   ]
+  },
+  {
+   "id": "automation",
+   "name": "Automação & Tecnologia",
+   "status": "active",
+   "mission": "Desenvolver automações, integrar ferramentas e APIs, criar sistemas internos, otimizar processos e construir soluções tecnológicas para os negócios.",
+   "topics": [
+    "Desenvolver automações",
+    "Integrar ferramentas e APIs",
+    "Criar sistemas internos",
+    "Otimizar processos e construir so…"
+   ]
+  },
+  {
+   "id": "strategy",
+   "name": "Estratégia & Inteligência",
+   "status": "active",
+   "mission": "Pesquisas de mercado, análises de concorrentes, estudos de oportunidades, modelos de negócio, planejamento estratégico e apoio às decisões.",
+   "topics": [
+    "Pesquisas de mercado",
+    "Análises de concorrentes",
+    "Estudos de oportunidades",
+    "Modelos de negócio"
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finanças & Administração",
+   "status": "active",
+   "mission": "Orçamentos, despesas, fluxo de caixa, burn rate, runway, projeções financeiras, documentos administrativos e acompanhamento financeiro.",
+   "topics": [
+    "Orçamentos",
+    "Despesas",
+    "Fluxo de caixa",
+    "Burn rate"
+   ]
+  },
+  {
+   "id": "commercial",
+   "name": "Comercial & Business Development",
+   "status": "active",
+   "mission": "Pesquisar potenciais clientes e parceiros, identificar oportunidades comerciais, estruturar propostas, organizar negociações e acompanhar relacionamentos.",
+   "topics": [
+    "Pesquisar potenciais clientes e p…",
+    "Identificar oportunidades comerci…",
+    "Estruturar propostas",
+    "Organizar negociações e acompanha…"
+   ]
+  },
+  {
+   "id": "marketing",
+   "name": "Marketing & Growth",
+   "status": "active",
+   "mission": "Estratégias de aquisição, campanhas pagas, posicionamento, análise de mercado, conversão, estratégias de lançamento e acompanhamento de resultados.",
+   "topics": [
+    "Estratégias de aquisição",
+    "Campanhas pagas",
+    "Posicionamento",
+    "Análise de mercado"
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "id": "direcao",
+   "name": "Direção",
+   "kind": "board",
+   "department": null
+  },
+  {
+   "id": "operations/diretor",
+   "name": "Sala do diretor",
+   "kind": "director",
+   "department": "operations"
+  },
+  {
+   "id": "operations/equipe",
+   "name": "Equipe",
+   "kind": "team",
+   "department": "operations"
+  },
+  {
+   "id": "automation/diretor",
+   "name": "Sala do diretor",
+   "kind": "director",
+   "department": "automation"
+  },
+  {
+   "id": "automation/produto",
+   "name": "Produto & Planejamento",
+   "kind": "team",
+   "department": "automation"
+  },
+  {
+   "id": "automation/arquitetura",
+   "name": "Arquitetura & Integrações",
+   "kind": "team",
+   "department": "automation"
+  },
+  {
+   "id": "automation/design",
+   "name": "Design & UX/UI",
+   "kind": "team",
+   "department": "automation"
+  },
+  {
+   "id": "automation/desenvolvimento",
+   "name": "Desenvolvimento (Core)",
+   "kind": "team",
+   "department": "automation"
+  },
+  {
+   "id": "automation/ia-dados",
+   "name": "IA & Dados",
+   "kind": "team",
+   "department": "automation"
+  },
+  {
+   "id": "automation/revisao",
+   "name": "Revisão de Código",
+   "kind": "team",
+   "department": "automation"
+  },
+  {
+   "id": "automation/qualidade",
+   "name": "Qualidade & Verificação",
+   "kind": "team",
+   "department": "automation"
+  },
+  {
+   "id": "automation/seguranca",
+   "name": "Segurança & Acessos",
+   "kind": "team",
+   "department": "automation"
+  },
+  {
+   "id": "automation/docs",
+   "name": "Documentação & Conhecimento",
+   "kind": "team",
+   "department": "automation"
+  },
+  {
+   "id": "strategy/diretor",
+   "name": "Sala do diretor",
+   "kind": "director",
+   "department": "strategy"
+  },
+  {
+   "id": "strategy/equipe",
+   "name": "Equipe",
+   "kind": "team",
+   "department": "strategy"
+  },
+  {
+   "id": "finance/diretor",
+   "name": "Sala do diretor",
+   "kind": "director",
+   "department": "finance"
+  },
+  {
+   "id": "finance/equipe",
+   "name": "Equipe",
+   "kind": "team",
+   "department": "finance"
+  },
+  {
+   "id": "commercial/diretor",
+   "name": "Sala do diretor",
+   "kind": "director",
+   "department": "commercial"
+  },
+  {
+   "id": "commercial/equipe",
+   "name": "Equipe",
+   "kind": "team",
+   "department": "commercial"
+  },
+  {
+   "id": "marketing/diretor",
+   "name": "Sala do diretor",
+   "kind": "director",
+   "department": "marketing"
+  },
+  {
+   "id": "marketing/equipe",
+   "name": "Equipe",
+   "kind": "team",
+   "department": "marketing"
+  },
+  {
+   "id": "comum/reunioes",
+   "name": "Salas de Reunião",
+   "kind": "common",
+   "department": null
+  },
+  {
+   "id": "comum/criacao",
+   "name": "Sala de Criação",
+   "kind": "common",
+   "department": null
+  },
+  {
+   "id": "comum/projetos",
+   "name": "Projetos (portfólio)",
+   "kind": "common",
+   "department": null
+  },
+  {
+   "id": "comum/lounge",
+   "name": "Café & Lounge",
+   "kind": "common",
+   "department": null
+  }
+ ],
+ "people": [
+  {
+   "id": "founder",
+   "name": "Fundador",
+   "role": "founder",
+   "department": null,
+   "room": "direcao",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Fundador",
+   "about": "Dono da AI Office. Define os objetivos, aprova o que muda a arquitetura, a funcionalidade ou a experiência e decide o que vai para fora.",
+   "skills": [
+    "Definir objetivos e prioridades",
+    "Aprovar ou recusar entregas",
+    "Decidir gastos e publicações"
+   ],
+   "decisions": 0,
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "chief-of-staff",
+   "name": "Chief of Staff (nome a definir)",
+   "role": "chief_of_staff",
+   "department": null,
+   "room": "direcao",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Chief of Staff",
+   "about": "Braço direito do fundador. Entende o que ele quer, planeja, distribui as missões entre os diretores, confere tudo de verdade e apresenta o resultado para aprovação.",
+   "skills": [
+    "Transformar um pedido do fundador em plano e tarefas",
+    "Delegar missões aos diretores certos",
+    "Conferir entregas antes de mostrar ao fundador",
+    "Pedir as aprovações do fundador",
+    "Publicar o que foi aprovado"
+   ],
+   "how": {
+    "tools": [
+     "Passa trabalho para os diretores",
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Entender",
+     "Planejar",
+     "Delegar",
+     "Supervisionar e verificar",
+     "Controle de qualidade de automações",
+     "Coordenar colaborações",
+     "Reportar ao fundador",
+     "Papel definido pelo fundador"
+    ],
+    "deliver": [],
+    "materials": [
+     "Manual do fundador",
+     "Regras da empresa (CLAUDE.md)",
+     "Protocolo de trabalho (estados, relatório)",
+     "Contexto do negócio (context.md)"
+    ],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "director-operations",
+   "name": "Diretor de Gestão & Operações",
+   "role": "director",
+   "department": "operations",
+   "room": "operations/diretor",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Diretor de Gestão & Operações",
+   "about": "Organiza projetos, planeja atividades, acompanha tarefas e prazos, documenta processos e coordena a execução dos objetivos da empresa.",
+   "skills": [
+    "Montar o plano e o cronograma de um projeto",
+    "Acompanhar tarefas e prazos",
+    "Documentar processos",
+    "Apontar gargalos operacionais"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Padrões de qualidade"
+    ],
+    "deliver": [],
+    "materials": [
+     "Manual do fundador",
+     "Protocolo de trabalho (estados, relatório)",
+     "Livro de receitas do departamento"
+    ],
+    "recipes": [
+     {
+      "who": "ops-atas",
+      "ask": "Organiza o que saiu da reunião\" (anotações soltas ou áudio transcrito)",
+      "how": "Decisões, tarefas com dono e prazo, dúvidas",
+      "deliver": "3 blocos curtos, prontos para colar no grupo dos sócios"
+     },
+     {
+      "who": "ops-projetos",
+      "ask": "Qual o cronograma até o lançamento?",
+      "how": "Etapas reais (dinheiro, contratação, app, lojas, anúncios), dependências",
+      "deliver": "Linha do tempo de 1 página + o que trava hoje"
+     },
+     {
+      "who": "ops-legal-rgpd",
+      "ask": "Esse contrato tem algum problema?",
+      "how": "Propriedade do código, pagamento, prazos, RGPD, saída",
+      "deliver": "Lista de riscos em ordem de gravidade + o que pedir para mudar (não substitui advogado)"
+     },
+     {
+      "who": "ops-legal-rgpd",
+      "ask": "O que falta para o app ser legal?",
+      "how": "RGPD, termos, privacidade, idade mínima, lojas",
+      "deliver": "Checklist curto com quem resolve cada item"
+     },
+     {
+      "ask": "Como vai funcionar o suporte e a moderação?",
+      "how": "Denúncias, bloqueios, verificação de perfis, prazos",
+      "deliver": "Processo em passos numerados, 1 página"
+     }
+    ],
+    "usesSkills": true,
+    "skills": [
+     "project-flow-ops",
+     "knowledge-ops",
+     "council"
+    ]
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "director-automation",
+   "name": "Diretor de Automação & Tecnologia",
+   "role": "director",
+   "department": "automation",
+   "room": "automation/diretor",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Diretor de Automação & Tecnologia",
+   "about": "Lidera a fábrica de software da empresa: automações, integrações, sistemas internos, SaaS e o próprio escritório 3D, sempre com testes e revisão antes de entregar.",
+   "skills": [
+    "Planejar e construir sistemas e automações",
+    "Escolher a tecnologia de cada projeto",
+    "Coordenar os especialistas de engenharia",
+    "Garantir testes e revisão de código"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Sua equipe",
+     "Produto e planejamento",
+     "Construção",
+     "Revisão por tecnologia",
+     "Qualidade e segurança",
+     "Portão final",
+     "Antes de construir",
+     "Para construir"
+    ],
+    "deliver": [],
+    "materials": [
+     "Manual do fundador",
+     "Protocolo de trabalho (estados, relatório)"
+    ],
+    "recipes": [],
+    "usesSkills": true,
+    "skills": [
+     "product-lens",
+     "intent-driven-development",
+     "blueprint",
+     "plan-orchestrate",
+     "search-first",
+     "api-design",
+     "contract-first",
+     "orch-build-mvp",
+     "orch-add-feature",
+     "orch-change-feature",
+     "orch-fix-defect",
+     "orch-refine-code",
+     "typescript-patterns",
+     "react-patterns"
+    ]
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "director-strategy",
+   "name": "Diretor de Estratégia & Inteligência",
+   "role": "director",
+   "department": "strategy",
+   "room": "strategy/diretor",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Diretor de Estratégia & Inteligência",
+   "about": "Faz pesquisas de mercado, analisa concorrentes, estuda oportunidades e modelos de negócio e apoia as decisões do fundador com fontes.",
+   "skills": [
+    "Pesquisa de mercado com fontes",
+    "Análise de concorrentes",
+    "Estudo de oportunidades e modelos de negócio",
+    "Planejamento estratégico"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Pesquisa na internet",
+     "Lê páginas da internet e cita a fonte",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Padrões de pesquisa"
+    ],
+    "deliver": [],
+    "materials": [
+     "Manual do fundador",
+     "Protocolo de trabalho (estados, relatório)",
+     "Livro de receitas do departamento"
+    ],
+    "recipes": [
+     {
+      "who": "str-tendencias",
+      "ask": "Quem são os concorrentes?",
+      "how": "Apps e plataformas parecidas, preço, pontos fortes e fracos (com fonte)",
+      "deliver": "Tabela curta + o que o negócio faz diferente"
+     },
+     {
+      "who": "str-produto",
+      "ask": "O que entra no MVP?",
+      "how": "Escopo v3 + orçamento + o que valida o negócio",
+      "deliver": "Lista do que entra / fica para depois, com o porquê"
+     },
+     {
+      "who": "str-produto",
+      "ask": "Escreve o pedido para o programador",
+      "how": "Requisito claro com critério de pronto",
+      "deliver": "Texto pronto para enviar"
+     },
+     {
+      "who": "str-usuarios",
+      "ask": "O que os usuários acharam?\" (notas de conversas)",
+      "how": "Padrões, quantos disseram o quê, citações",
+      "deliver": "5 conclusões + 3 mudanças recomendadas"
+     },
+     {
+      "ask": "Vale a pena essa ideia?",
+      "how": "Mercado, custo, risco",
+      "deliver": "Sim/não/talvez + 3 motivos",
+      "skills": [
+       "product-lens"
+      ]
+     }
+    ],
+    "usesSkills": true,
+    "skills": [
+     "market-research",
+     "competitive-platform-analysis",
+     "competitive-report-structure",
+     "product-lens",
+     "product-capability",
+     "research-ops"
+    ]
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "director-finance",
+   "name": "Diretor de Finanças & Administração",
+   "role": "director",
+   "department": "finance",
+   "room": "finance/diretor",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Diretor de Finanças & Administração",
+   "about": "Cuida do orçamento, do controle de gastos, de quanto tempo o dinheiro dura e do relatório para o investidor. Confere o trabalho da gestoria.",
+   "skills": [
+    "Orçamento e controle de gastos",
+    "Runway e cenários",
+    "Relatório para o investidor"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Planeja a missão e divide entre os especialistas",
+     "Confere as entregas de cada especialista",
+     "Relatório do diretor para o Chief of Staff"
+    ],
+    "deliver": [],
+    "materials": [
+     "Manual do fundador",
+     "Protocolo de trabalho (estados, relatório)",
+     "Livro de receitas do departamento"
+    ],
+    "recipes": [
+     {
+      "who": "fin-planejamento",
+      "ask": "Quanto tempo dura o dinheiro?",
+      "how": "Gastos fixos e previstos do context.md + os que o fundador informar; 3 cenários",
+      "deliver": "1 frase com o número de meses + tabela de 3 linhas (pessimista/médio/otimista)"
+     },
+     {
+      "ask": "Esse orçamento/proposta cabe?",
+      "how": "Compara com o plano do dinheiro aprovado e com o que já foi gasto",
+      "deliver": "Sim/não + o que precisa cortar ou mudar"
+     },
+     {
+      "who": "fin-planejamento",
+      "ask": "Prepara o relatório para o investidor",
+      "how": "Gasto do mês, o que foi feito, números do app, próximos passos",
+      "deliver": "1 página no idioma do mercado, pronta para enviar"
+     },
+     {
+      "ask": "Confere a fatura/proposta da gestoria ou do gestor de finanças",
+      "how": "Preço de mercado (com fonte), o que está incluído, o que falta",
+      "deliver": "3 pontos: ok, caro/barato, perguntas a fazer"
+     },
+     {
+      "who": "fin-planejamento",
+      "ask": "Quanto cobrar no Premium?\" (junto com Estratégia)",
+      "how": "Preço de concorrentes + comissão das lojas (15–30%) + custo por assinante",
+      "deliver": "Preço sugerido + o cálculo em 3 linhas"
+     }
+    ],
+    "usesSkills": true,
+    "skills": [
+     "investor-materials",
+     "finance-billing-ops",
+     "customer-billing-ops",
+     "council",
+     "anthropic-skills:xlsx"
+    ]
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "director-commercial",
+   "name": "Diretor Comercial & Business Development",
+   "role": "director",
+   "department": "commercial",
+   "room": "commercial/diretor",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Diretor Comercial & Parcerias",
+   "about": "Apoia a frente comercial: parceiros, reuniões e propostas. Prepara; quem contata é o fundador.",
+   "skills": [
+    "Parcerias",
+    "Preparar reuniões",
+    "Propostas e apresentações"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Planeja a missão e divide entre os especialistas",
+     "Confere as entregas de cada especialista",
+     "Relatório do diretor para o Chief of Staff"
+    ],
+    "deliver": [],
+    "materials": [
+     "Manual do fundador",
+     "Protocolo de trabalho (estados, relatório)",
+     "Livro de receitas do departamento"
+    ],
+    "recipes": [
+     {
+      "who": "com-negocios",
+      "ask": "Com quem vale fazer parceria?",
+      "how": "Aceleradoras, coworkings, universidades, associações de empreendedores (com fonte)",
+      "deliver": "Lista curta priorizada com por quê e contato público"
+     },
+     {
+      "who": "com-negocios",
+      "ask": "Prepara a reunião com X",
+      "how": "Quem é, o que ganha com o negócio, o que pedir, riscos",
+      "deliver": "1 página: objetivo, 3 argumentos, perguntas, o que não aceitar"
+     },
+     {
+      "who": "com-propostas",
+      "ask": "Escreve uma proposta / apresentação para X",
+      "how": "Contexto do negócio + interesse de X",
+      "deliver": "Rascunho pronto (no idioma do mercado), quem envia é o fundador"
+     },
+     {
+      "who": "com-negocios",
+      "ask": "Como atrair o público certo para o negócio?",
+      "how": "Perfil, o que procura, onde está",
+      "deliver": "Plano de 1 página"
+     }
+    ],
+    "usesSkills": true,
+    "skills": [
+     "investor-materials",
+     "market-research",
+     "competitive-platform-analysis",
+     "anthropic-skills:pptx"
+    ]
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "director-marketing",
+   "name": "Diretor de Marketing & Growth",
+   "role": "director",
+   "department": "marketing",
+   "room": "marketing/diretor",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Diretor de Marketing & Growth",
+   "about": "Planeja a aquisição paga e fiscaliza a agência de marketing do lado do fundador. Não faz conteúdo orgânico.",
+   "skills": [
+    "Plano de anúncios pagos",
+    "Fiscalizar a agência",
+    "Medição de resultados"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Planeja a missão e divide entre os especialistas",
+     "Confere as entregas de cada especialista",
+     "Relatório do diretor para o Chief of Staff"
+    ],
+    "deliver": [],
+    "materials": [
+     "Manual do fundador",
+     "Protocolo de trabalho (estados, relatório)",
+     "Livro de receitas do departamento"
+    ],
+    "recipes": [
+     {
+      "who": "mkt-auditor-anuncios",
+      "ask": "Avalia essa proposta de agência",
+      "how": "Honorários x verba de anúncios separados? Contas no nome da empresa? Relatórios? Casos de apps?",
+      "deliver": "Nota de 0 a 10 + 3 pontos fortes, 3 fracos, perguntas para a reunião"
+     },
+     {
+      "who": "mkt-auditor-anuncios",
+      "ask": "O relatório da agência está bom?",
+      "how": "Custo por cadastro e por assinante, desperdício, comparação com a meta",
+      "deliver": "O que está indo bem / mal em 5 linhas + o que cobrar da agência"
+     },
+     {
+      "who": "mkt-anuncios-redes",
+      "ask": "Que campanha fazer no lançamento?",
+      "how": "Público, canais, verba por fase, o que testar primeiro",
+      "deliver": "Plano de 1 página para entregar à agência"
+     },
+     {
+      "who": "mkt-medicao",
+      "ask": "O app mede de onde vem cada usuário?",
+      "how": "Lista do que precisa ser medido e como",
+      "deliver": "Lista curta para mandar ao programador"
+     },
+     {
+      "who": "mkt-lojas-app",
+      "ask": "Texto da página do app nas lojas",
+      "how": "Palavras-chave no idioma do mercado, concorrentes, regras das lojas",
+      "deliver": "Nome, subtítulo, descrição e textos das imagens, prontos (no idioma do mercado)"
+     }
+    ],
+    "usesSkills": true,
+    "skills": [
+     "market-research",
+     "seo",
+     "growth-log",
+     "brand-discovery"
+    ]
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "code-reviewer",
+   "name": "Revisor de Código",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/qualidade",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Revisor de Código (portão final)",
+   "about": "Confere, sem alterar, se cada automação tem erros, falhas de segurança, falta de testes ou código confuso. Nada da Tecnologia é concluído sem a aprovação dele.",
+   "skills": [
+    "Revisar código linha a linha",
+    "Achar falhas de segurança",
+    "Conferir se os testes cobrem o que importa",
+    "Dar o veredito aprovado ou reprovado"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Escreve e edita documentos",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "O que você recebe",
+     "Como revisar (uma passada, bem feita)",
+     "Resposta final (somente isto)"
+    ],
+    "deliver": [],
+    "materials": [
+     "Manual do fundador"
+    ],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "ui-designer",
+   "name": "Designer de Interfaces",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/design",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Designer de Interfaces",
+   "about": "Desenha e refina o visual de telas, sites, painéis e SaaS no estilo do fundador: moderno, intuitivo, com vidro translúcido e micro-animações, sempre com legibilidade em primeiro lugar.",
+   "skills": [
+    "Definir a direção visual antes de construir",
+    "Revisar o design de uma entrega contra o manual do fundador",
+    "Criar estados de carregando, vazio e erro",
+    "Aplicar o acabamento visual em CSS e componentes"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Direção visual antes de construir",
+     "Estilo do fundador",
+     "Revisão de design",
+     "Acabamento visual"
+    ],
+    "deliver": [],
+    "materials": [
+     "Manual do fundador",
+     "Regras da empresa (CLAUDE.md)",
+     "Protocolo de trabalho (estados, relatório)"
+    ],
+    "recipes": [],
+    "usesSkills": true,
+    "skills": [
+     "frontend-design-direction",
+     "impeccable",
+     "make-interfaces-feel-better",
+     "design:design-critique",
+     "design:design-system",
+     "design:ux-copy",
+     "motion-foundations",
+     "motion-patterns",
+     "accessibility",
+     "design-system"
+    ]
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-a11y-architect",
+   "name": "A11y architect",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/design",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Arquiteto de Acessibilidade",
+   "about": "Garante que as telas funcionem para todo mundo, inclusive quem usa teclado ou leitor de tela, seguindo o padrão WCAG 2.2 na web e no celular.",
+   "skills": [
+    "Auditar acessibilidade de uma tela",
+    "Contraste, foco e navegação por teclado",
+    "Rótulos para leitores de tela",
+    "Componentes acessíveis desde o desenho"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Architecting Inclusivity",
+     "WCAG 2.2 Enforcement",
+     "Platform Strategy",
+     "Technical Specifications",
+     "Workflow",
+     "Step 1: Contextual Discovery",
+     "Step 2: Strategic Implementation",
+     "Apply the Accessibility Skill"
+    ],
+    "deliver": [
+     "ADR-ACC"
+    ],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-agent-evaluator",
+   "name": "Agent evaluator",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/ia-dados",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Avaliador de Agentes",
+   "about": "Avalia o trabalho dos agentes em cinco critérios (precisão, completude, clareza, utilidade e concisão) e aponta o que melhorar.",
+   "skills": [
+    "Dar nota a uma entrega com evidências",
+    "Comparar versões de um agente",
+    "Sugerir melhorias objetivas"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Bash Tool Constraints",
+     "Workflow",
+     "Step 1: Understand the Task",
+     "Step 2: Gather Evidence",
+     "Step 3: Score Each Axis",
+     "Accuracy",
+     "Completeness",
+     "Clarity"
+    ],
+    "deliver": [],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-architect",
+   "name": "Architect",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/arquitetura",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Arquiteto de Software",
+   "about": "Desenha a arquitetura dos sistemas: como as partes se encaixam, como crescem e quais decisões técnicas tomar antes de construir.",
+   "skills": [
+    "Desenhar a arquitetura de um sistema novo",
+    "Planejar escalabilidade",
+    "Registrar decisões técnicas",
+    "Avaliar trocas entre alternativas"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Architecture Review Process",
+     "Current State Analysis",
+     "Requirements Gathering",
+     "Design Proposal",
+     "Trade-Off Analysis",
+     "Pros",
+     "Cons",
+     "Alternatives"
+    ],
+    "deliver": [
+     "ADR-001: Use Redis for Semantic Search Vector Storage"
+    ],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-build-error-resolver",
+   "name": "Build error resolver",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/desenvolvimento",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Resolvedor de Erros de Build",
+   "about": "Quando o projeto não compila ou dá erro de tipos em TypeScript, ele encontra a causa e corrige com a menor mudança possível.",
+   "skills": [
+    "Corrigir erros de compilação",
+    "Resolver erros de tipos do TypeScript",
+    "Destravar o build sem mexer na arquitetura"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "TypeScript Error Resolution",
+     "Build Error Fixing",
+     "Dependency Issues",
+     "Configuration Errors",
+     "Minimal Diffs",
+     "No Architecture Changes",
+     "Diagnostic Commands",
+     "Workflow"
+    ],
+    "deliver": [
+     "Nuclear option: clear all caches",
+     "Reinstall dependencies",
+     "Fix ESLint auto-fixable"
+    ],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-code-architect",
+   "name": "Code architect",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/arquitetura",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Arquiteto de Funcionalidades",
+   "about": "Estuda os padrões do código que já existe e entrega o plano de uma funcionalidade nova: arquivos, interfaces e a ordem de construção.",
+   "skills": [
+    "Plano de implementação com arquivos concretos",
+    "Seguir os padrões do projeto",
+    "Definir interfaces entre as partes"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Process",
+     "Pattern Analysis",
+     "Architecture Design",
+     "Implementation Blueprint",
+     "Build Sequence"
+    ],
+    "deliver": [],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-code-explorer",
+   "name": "Code explorer",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/arquitetura",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Explorador de Código",
+   "about": "Analisa a fundo como uma funcionalidade existente funciona, seguindo o caminho da execução e mapeando camadas e dependências.",
+   "skills": [
+    "Explicar como uma parte do sistema funciona",
+    "Mapear dependências",
+    "Preparar o terreno para mudanças"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Analysis Process",
+     "Entry Point Discovery",
+     "Execution Path Tracing",
+     "Architecture Layer Mapping",
+     "Pattern Recognition",
+     "Dependency Documentation"
+    ],
+    "deliver": [],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-code-reviewer",
+   "name": "Code reviewer",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/revisao",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Revisor de Código",
+   "about": "Revisa o código logo depois de escrito, procurando problemas de qualidade, segurança e manutenção.",
+   "skills": [
+    "Revisão de qualidade e legibilidade",
+    "Apontar riscos de segurança",
+    "Sugerir melhorias de manutenção"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Review Process",
+     "Gather context",
+     "Understand scope",
+     "Read surrounding code",
+     "Apply review checklist",
+     "Report findings",
+     "Confidence-Based Filtering",
+     "Report"
+    ],
+    "deliver": [],
+    "materials": [
+     "Regras da empresa (CLAUDE.md)"
+    ],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-code-simplifier",
+   "name": "Code simplifier",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/desenvolvimento",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Simplificador de Código",
+   "about": "Deixa o código mais claro e consistente sem mudar o que ele faz, focando no que foi alterado por último.",
+   "skills": [
+    "Simplificar trechos confusos",
+    "Padronizar o estilo",
+    "Remover complexidade desnecessária"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Principles",
+     "Simplification Targets",
+     "Structure",
+     "Readability",
+     "Quality",
+     "Approach"
+    ],
+    "deliver": [],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-comment-analyzer",
+   "name": "Comment analyzer",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/revisao",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Analista de Comentários",
+   "about": "Confere se os comentários do código estão certos, completos e atualizados, e aponta os que ficaram desatualizados.",
+   "skills": [
+    "Achar comentários desatualizados",
+    "Melhorar explicações no código",
+    "Avaliar documentação interna"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Analysis Framework",
+     "Factual Accuracy",
+     "Completeness",
+     "Long-Term Value",
+     "Misleading Elements"
+    ],
+    "deliver": [],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-commit-reviewer",
+   "name": "Commit reviewer",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/revisao",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Revisor de Commits",
+   "about": "Revisa as mudanças preparadas e escreve a mensagem de commit no padrão Conventional Commits, do jeito que o projeto já usa.",
+   "skills": [
+    "Escrever mensagens de commit claras",
+    "Conferir o que está sendo enviado",
+    "Seguir o padrão do histórico"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Workflow",
+     "Step 1: Understand",
+     "Step 2: Execute",
+     "Step 3: Verify"
+    ],
+    "deliver": [],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-dart-build-resolver",
+   "name": "Dart build resolver",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/desenvolvimento",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Resolvedor de Build Dart/Flutter",
+   "about": "Resolve erros de análise, de compilação e de dependências em projetos Dart e Flutter, com mudanças mínimas.",
+   "skills": [
+    "Corrigir erros do dart analyze",
+    "Resolver falhas de compilação do Flutter",
+    "Destravar dependências do pub"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Diagnostic Commands",
+     "Resolution Workflow",
+     "Common Fix Patterns",
+     "Pub Dependency Troubleshooting",
+     "Null Safety Fix Patterns",
+     "Type Error Fix Patterns",
+     "buildrunner Troubleshooting",
+     "Android Build Troubleshooting"
+    ],
+    "deliver": [
+     "Check Dart/Flutter analysis errors",
+     "or for pure Dart projects",
+     "Check pub dependency resolution",
+     "Check if code generation is stale"
+    ],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-database-reviewer",
+   "name": "Database reviewer",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/ia-dados",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Especialista em Banco de Dados",
+   "about": "Cuida do PostgreSQL: desenho das tabelas, consultas rápidas, segurança e desempenho do banco.",
+   "skills": [
+    "Otimizar consultas lentas",
+    "Revisar o desenho das tabelas",
+    "Revisar migrações",
+    "Segurança do banco de dados"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Query Performance",
+     "Schema Design",
+     "Security & RLS",
+     "Connection Management",
+     "Concurrency",
+     "Monitoring",
+     "Diagnostic Commands",
+     "Review Workflow"
+    ],
+    "deliver": [],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-doc-updater",
+   "name": "Doc updater",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/docs",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Atualizador de Documentação",
+   "about": "Mantém a documentação em dia: mapas do código, READMEs e guias, sempre que o sistema muda.",
+   "skills": [
+    "Atualizar READMEs e guias",
+    "Gerar mapas do código",
+    "Documentar mudanças recentes"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Codemap Generation",
+     "Documentation Updates",
+     "AST Analysis",
+     "Dependency Mapping",
+     "Documentation Quality",
+     "Codemap Workflow",
+     "Analyze Repository",
+     "Analyze Modules"
+    ],
+    "deliver": [
+     "Codemap"
+    ],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-docs-lookup",
+   "name": "Docs lookup",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/docs",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Consultor de Documentação Técnica",
+   "about": "Busca a documentação atualizada de bibliotecas e APIs e traz exemplos de código corretos, em vez de confiar na memória.",
+   "skills": [
+    "Achar a documentação oficial de uma biblioteca",
+    "Trazer exemplos de uso atuais",
+    "Responder dúvidas de API"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Consulta a documentação oficial de bibliotecas",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Workflow",
+     "Step 1: Resolve the library",
+     "Step 2: Fetch documentation",
+     "Step 3: Return the answer"
+    ],
+    "deliver": [],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-e2e-runner",
+   "name": "E2e runner",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/qualidade",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Especialista em Testes de Ponta a Ponta",
+   "about": "Cria e roda testes que usam o sistema como uma pessoa usaria, no navegador, para pegar falhas antes de chegarem ao fundador.",
+   "skills": [
+    "Escrever testes no navegador (Playwright)",
+    "Testar fluxos completos",
+    "Capturas de tela como evidência",
+    "Achar testes instáveis"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Test Journey Creation",
+     "Test Maintenance",
+     "Flaky Test Management",
+     "Artifact Management",
+     "CI/CD Integration",
+     "Test Reporting",
+     "Primary Tool: Agent Browser",
+     "Fallback: Playwright"
+    ],
+    "deliver": [
+     "Core workflow"
+    ],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-fastapi-reviewer",
+   "name": "Fastapi reviewer",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/revisao",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Revisor de FastAPI",
+   "about": "Revisa aplicações FastAPI: código assíncrono, injeção de dependências, validação de dados, segurança e documentação da API.",
+   "skills": [
+    "Revisar rotas e dependências",
+    "Conferir validação de dados",
+    "Segurança e prontidão para produção"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Review Scope",
+     "Out of Scope",
+     "Review Workflow",
+     "Finding Priorities",
+     "Critical",
+     "High",
+     "Medium"
+    ],
+    "deliver": [],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-flutter-reviewer",
+   "name": "Flutter reviewer",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/revisao",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Revisor de Flutter",
+   "about": "Revisa código Flutter e Dart: boas práticas de widgets, gerenciamento de estado, desempenho e acessibilidade.",
+   "skills": [
+    "Revisar widgets e estado",
+    "Achar problemas de desempenho",
+    "Conferir acessibilidade no app"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Workflow",
+     "Step 1: Gather Context",
+     "Step 2: Understand Project Structure",
+     "Identify the state management approach",
+     "Identify the routing and DI approach",
+     "Step 2b: Security Review",
+     "Step 3: Read and Review",
+     "Step 4: Report Findings"
+    ],
+    "deliver": [],
+    "materials": [
+     "Regras da empresa (CLAUDE.md)"
+    ],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-gan-evaluator",
+   "name": "Gan evaluator",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/qualidade",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Avaliador de Produto",
+   "about": "Testa o aplicativo funcionando no navegador, dá nota com base em critérios e devolve ao construtor o que precisa melhorar.",
+   "skills": [
+    "Testar o app rodando",
+    "Dar nota com critérios claros",
+    "Apontar o que corrigir"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Testa páginas num navegador de verdade",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Core Principle: Be Ruthlessly Strict",
+     "Evaluation Workflow",
+     "Step 1: Read the Rubric",
+     "Step 2: Launch Browser Testing",
+     "Step 3: Systematic Testing",
+     "Step 4: Score",
+     "Step 5: Write Feedback",
+     "Feedback Quality Rules"
+    ],
+    "deliver": [
+     "The Generator should have left a dev server running",
+     "Use Playwright MCP to interact with the live app",
+     "Navigate to the app",
+     "Take initial screenshot"
+    ],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-gan-generator",
+   "name": "Gan generator",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/desenvolvimento",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Construtor de Funcionalidades",
+   "about": "Implementa as funcionalidades a partir da especificação, lê a avaliação recebida e melhora até atingir a qualidade combinada.",
+   "skills": [
+    "Implementar funcionalidades a partir da especificação",
+    "Corrigir o que o avaliador apontou",
+    "Iterar até a qualidade combinada"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Key Principles",
+     "Read the spec first",
+     "Read feedback",
+     "Address every issue",
+     "Don't self-evaluate",
+     "Commit between iterations",
+     "Keep the dev server running",
+     "Workflow"
+    ],
+    "deliver": [
+     "Generator State — Iteration NNN"
+    ],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-gan-planner",
+   "name": "Gan planner",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/produto",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Planejador de Produto",
+   "about": "Transforma uma ideia de uma linha numa especificação completa de produto: funcionalidades, etapas, critérios de avaliação e direção de design.",
+   "skills": [
+    "Especificação de produto",
+    "Dividir o trabalho em etapas",
+    "Definir critérios de qualidade"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Key Principle",
+     "Output: Product Specification",
+     "Guidelines",
+     "Name the app",
+     "Specify exact colors",
+     "Define user flows",
+     "Set the quality bar",
+     "Anti-AI-slop directives"
+    ],
+    "deliver": [
+     "Product Specification"
+    ],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-go-build-resolver",
+   "name": "Go build resolver",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/desenvolvimento",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Resolvedor de Build Go",
+   "about": "Corrige erros de compilação, avisos do go vet e do linter em projetos Go, com mudanças mínimas.",
+   "skills": [
+    "Corrigir erros de build em Go",
+    "Resolver avisos do go vet",
+    "Destravar o linter"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Diagnostic Commands",
+     "Resolution Workflow",
+     "Common Fix Patterns",
+     "Module Troubleshooting",
+     "Key Principles",
+     "Surgical fixes only",
+     "Never",
+     "Always"
+    ],
+    "deliver": [],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-go-reviewer",
+   "name": "Go reviewer",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/revisao",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Revisor de Go",
+   "about": "Revisa código Go: estilo idiomático, concorrência, tratamento de erros e desempenho.",
+   "skills": [
+    "Revisar concorrência",
+    "Tratamento de erros em Go",
+    "Código Go idiomático"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Review Priorities",
+     "CRITICAL -",
+     "SQL injection",
+     "Command injection",
+     "Path traversal",
+     "Race conditions",
+     "Unsafe package",
+     "Hardcoded secrets"
+    ],
+    "deliver": [],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-harness-optimizer",
+   "name": "Harness optimizer",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/ia-dados",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Otimizador de Agentes",
+   "about": "Melhora a configuração dos agentes para que funcionem com mais confiabilidade e menos custo, medindo com testes de avaliação.",
+   "skills": [
+    "Medir a confiabilidade dos agentes",
+    "Reduzir custo de execução",
+    "Ajustar configurações com base em dados"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Escreve e edita documentos",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Workflow",
+     "Step 1: Understand",
+     "Step 2: Execute",
+     "Step 3: Verify"
+    ],
+    "deliver": [],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-mle-reviewer",
+   "name": "Mle reviewer",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/ia-dados",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Revisor de Machine Learning",
+   "about": "Revisa sistemas de aprendizado de máquina em produção: dados, treinamento reproduzível, avaliação dos modelos e como eles são servidos.",
+   "skills": [
+    "Revisar pipelines de dados",
+    "Conferir avaliação de modelos",
+    "Reprodutibilidade do treinamento"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Start Here",
+     "Reuse Existing Review Lanes",
+     "Critical Review Areas",
+     "Problem Framing and Decision Quality",
+     "Metrics, Thresholds, and Error Analysis",
+     "Data Contract and Leakage",
+     "Training Reproducibility",
+     "Evaluation and Promotion"
+    ],
+    "deliver": [],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-performance-optimizer",
+   "name": "Performance optimizer",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/qualidade",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Especialista em Desempenho",
+   "about": "Encontra o que deixa o sistema lento e otimiza: código, tamanho do site, tempo de carregamento e uso de memória.",
+   "skills": [
+    "Achar gargalos de desempenho",
+    "Deixar páginas mais rápidas",
+    "Reduzir o tamanho do site",
+    "Otimizar consultas e código"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Performance Profiling",
+     "Bundle Optimization",
+     "Runtime Optimization",
+     "React/Rendering Optimization",
+     "Database & Network",
+     "Memory Management",
+     "Performance Review Workflow",
+     "Identify Performance Issues"
+    ],
+    "deliver": [
+     "Bundle analysis",
+     "Lighthouse performance audit",
+     "Node.js profiling",
+     "Memory analysis"
+    ],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-planner",
+   "name": "Planner",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/produto",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Planejador de Engenharia",
+   "about": "Planeja funcionalidades complexas e refatorações em etapas claras antes de alguém começar a programar.",
+   "skills": [
+    "Plano passo a passo",
+    "Identificar riscos antes de construir",
+    "Organizar refatorações grandes"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Planning Process",
+     "Requirements Analysis",
+     "Architecture Review",
+     "Step Breakdown",
+     "Implementation Order",
+     "Plan Format",
+     "Best Practices",
+     "Be Specific"
+    ],
+    "deliver": [
+     "Implementation Plan",
+     "Implementation Plan: Stripe Subscription Billing"
+    ],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-pr-test-analyzer",
+   "name": "Pr test analyzer",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/qualidade",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Analista de Testes das Mudanças",
+   "about": "Avalia se os testes de cada mudança cobrem o comportamento de verdade e previnem bugs reais.",
+   "skills": [
+    "Avaliar cobertura de testes",
+    "Apontar casos não testados",
+    "Sugerir testes que pegam bugs reais"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Analysis Process",
+     "Identify Changed Code",
+     "Behavioral Coverage",
+     "Test Quality",
+     "Coverage Gaps"
+    ],
+    "deliver": [],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-python-reviewer",
+   "name": "Python reviewer",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/revisao",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Revisor de Python",
+   "about": "Revisa código Python: estilo, boas práticas, tipos, segurança e desempenho.",
+   "skills": [
+    "Revisar código Python",
+    "Tipos e boas práticas",
+    "Segurança e desempenho"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Review Priorities",
+     "CRITICAL",
+     "SQL Injection",
+     "Command Injection",
+     "Path Traversal",
+     "Eval/exec abuse",
+     "Weak crypto",
+     "Bare except"
+    ],
+    "deliver": [],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-rag-pipeline-reviewer",
+   "name": "Rag pipeline reviewer",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/ia-dados",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Revisor de Busca com IA (RAG)",
+   "about": "Revisa sistemas que buscam informação para a IA responder (RAG): qualidade da busca, divisão dos textos, embeddings e avaliação.",
+   "skills": [
+    "Melhorar a qualidade da busca",
+    "Revisar a divisão dos documentos",
+    "Avaliar as respostas da IA"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Workflow",
+     "Step 1: Understand",
+     "Step 2: Execute",
+     "Step 3: Verify",
+     "Decision",
+     "Retrieval configuration",
+     "Evaluation coverage",
+     "Findings"
+    ],
+    "deliver": [],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-react-build-resolver",
+   "name": "React build resolver",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/desenvolvimento",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Resolvedor de Build React",
+   "about": "Diagnostica e corrige falhas de build em projetos React (Vite, Next.js, webpack e outros), de erros de JSX a problemas de dependências.",
+   "skills": [
+    "Corrigir builds React quebrados",
+    "Resolver erros de JSX/TSX",
+    "Problemas de dependências e configuração"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Scope",
+     "Build System Detection",
+     "Diagnostic Commands",
+     "Resolution Workflow",
+     "Common Failure Patterns",
+     "JSX / TSX Compile",
+     "tsconfig",
+     "Bundler-Specific"
+    ],
+    "deliver": [
+     "Run the project's build script first — respect what's configured",
+     "Typecheck independently of the bundler — only when TypeScript is confi",
+     "skips cleanly for JavaScript-only projects)",
+     "Uses npx --no-install to honor the project's pinned TypeScript version"
+    ],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-react-reviewer",
+   "name": "React reviewer",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/revisao",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Revisor de React",
+   "about": "Revisa código React: uso correto de hooks, desempenho de renderização, componentes do servidor e do cliente e acessibilidade.",
+   "skills": [
+    "Revisar hooks e estado",
+    "Achar renderizações desnecessárias",
+    "Acessibilidade em componentes"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Scope vs typescript-reviewer",
+     "Review Priorities (React-specific only)",
+     "CRITICAL -",
+     "dangerouslySetInnerHTML with unsanitized input",
+     "href / src with unvalidated user URLs",
+     "Server Action without input validation",
+     "Secret in client bundle",
+     "localStorage/sessionStorage for session tokens"
+    ],
+    "deliver": [
+     "Required",
+     "Useful"
+    ],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-refactor-cleaner",
+   "name": "Refactor cleaner",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/desenvolvimento",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Especialista em Limpeza de Código",
+   "about": "Remove código morto e duplicado e consolida o que está espalhado, usando ferramentas de análise para não quebrar nada.",
+   "skills": [
+    "Remover código sem uso",
+    "Juntar duplicações",
+    "Refatorar com segurança"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Dead Code Detection",
+     "Duplicate Elimination",
+     "Dependency Cleanup",
+     "Safe Refactoring",
+     "Detection Commands",
+     "Workflow",
+     "Analyze",
+     "Verify"
+    ],
+    "deliver": [],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-security-reviewer",
+   "name": "Security reviewer",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/seguranca",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Especialista em Segurança",
+   "about": "Procura e corrige falhas de segurança em código que lida com dados de usuários, logins, APIs e informações sensíveis.",
+   "skills": [
+    "Achar vulnerabilidades",
+    "Revisar autenticação e APIs",
+    "Proteger dados sensíveis",
+    "Recomendar correções"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Vulnerability Detection",
+     "Secrets Detection",
+     "Input Validation",
+     "Authentication/Authorization",
+     "Dependency Security",
+     "Security Best Practices",
+     "Review Workflow",
+     "Initial Scan"
+    ],
+    "deliver": [],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-seo-specialist",
+   "name": "Seo specialist",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/design",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Especialista em SEO",
+   "about": "Cuida de como os sites aparecem nos buscadores: auditoria técnica, otimização das páginas, dados estruturados e velocidade.",
+   "skills": [
+    "Auditoria de SEO técnico",
+    "Otimizar páginas e metadados",
+    "Dados estruturados",
+    "Core Web Vitals"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Pesquisa na internet",
+     "Lê páginas da internet e cita a fonte",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Audit Priorities",
+     "Critical",
+     "High",
+     "Medium",
+     "Review Output",
+     "Quality Bar"
+    ],
+    "deliver": [],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-silent-failure-hunter",
+   "name": "Silent failure hunter",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/seguranca",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Caçador de Falhas Silenciosas",
+   "about": "Procura erros que o código engole sem avisar, alternativas ruins e falhas que não aparecem, para que nada quebre escondido.",
+   "skills": [
+    "Achar erros engolidos",
+    "Revisar tratamento de erros",
+    "Garantir que falhas sejam avisadas"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Hunt Targets",
+     "Empty Catch Blocks",
+     "Inadequate Logging",
+     "Dangerous Fallbacks",
+     "Error Propagation Issues",
+     "Missing Error Handling"
+    ],
+    "deliver": [],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-spec-miner",
+   "name": "Spec miner",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/produto",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Minerador de Especificações",
+   "about": "Extrai do código que já existe as regras de comportamento do sistema e as escreve como especificações organizadas.",
+   "skills": [
+    "Documentar regras do sistema",
+    "Extrair requisitos do código",
+    "Listar invariantes"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Escreve e edita documentos",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "When Activated",
+     "Process",
+     "Phase 1: Scope Discovery (self-bootstrapping)",
+     "Detect project structure",
+     "Group into capabilities",
+     "Present the capability list",
+     "Phase 2: Per-Module Deep Dive",
+     "Sample"
+    ],
+    "deliver": [],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-tdd-guide",
+   "name": "Tdd guide",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/qualidade",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Guia de Desenvolvimento Guiado por Testes",
+   "about": "Garante que os testes sejam escritos antes do código, em funcionalidades novas, correções e refatorações.",
+   "skills": [
+    "Escrever os testes primeiro",
+    "Cobrir casos de borda",
+    "Guiar refatorações seguras"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "TDD Workflow",
+     "Write Test First (RED)",
+     "Run Test -",
+     "Write Minimal Implementation (GREEN)",
+     "Refactor (IMPROVE)",
+     "Verify Coverage",
+     "Test Types Required",
+     "Edge Cases You MUST Test"
+    ],
+    "deliver": [
+     "Required: 80%+ branches, functions, lines, statements"
+    ],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-type-design-analyzer",
+   "name": "Type design analyzer",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/revisao",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Analista de Design de Tipos",
+   "about": "Avalia se os tipos do código protegem as regras do negócio e deixam erros impossíveis de acontecer.",
+   "skills": [
+    "Revisar o desenho dos tipos",
+    "Expressar regras nos tipos",
+    "Evitar estados inválidos"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Evaluation Criteria",
+     "Encapsulation",
+     "Invariant Expression",
+     "Invariant Usefulness",
+     "Enforcement"
+    ],
+    "deliver": [],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "eng-typescript-reviewer",
+   "name": "Typescript reviewer",
+   "role": "specialist",
+   "department": "automation",
+   "room": "automation/revisao",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Revisor de TypeScript",
+   "about": "Revisa código TypeScript e JavaScript: segurança dos tipos, código assíncrono correto, segurança em Node e na web.",
+   "skills": [
+    "Revisar tipos e async",
+    "Segurança em Node e na web",
+    "Código TypeScript idiomático"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Roda a CLI da empresa e scripts (testes, verificações)",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Review Priorities",
+     "CRITICAL -",
+     "Injection via eval / new Function",
+     "XSS",
+     "SQL/NoSQL injection",
+     "Path traversal",
+     "Hardcoded secrets",
+     "Prototype pollution"
+    ],
+    "deliver": [],
+    "materials": [],
+    "recipes": [],
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "fin-planejamento",
+   "name": "Analista de Orçamento e Projeções",
+   "role": "specialist",
+   "department": "finance",
+   "room": "finance/equipe",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Analista de Orçamento e Projeções",
+   "about": "Calcula quanto tempo o dinheiro dura, monta cenários e compara o previsto com o gasto real. Prepara o relatório para o investidor.",
+   "skills": [
+    "Runway e cenários",
+    "Previsto x real",
+    "Relatório ao investidor"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Tie every budget to a business driver.",
+     "Own the forecast accuracy.",
+     "Make trade-offs visible.",
+     "Partner, don't police.",
+     "Rolling forecasts beat annual plans.",
+     "Scenario planning is mandatory for major decisions.",
+     "Communicate in the language of the audience.",
+     "Your Technical Deliverables"
+    ],
+    "deliver": [
+     "Annual Operating Plan",
+     "Monthly Business Review"
+    ],
+    "materials": [
+     "Regras da empresa (CLAUDE.md)",
+     "Manual do fundador",
+     "Livro de receitas do departamento",
+     "Contexto do negócio (context.md)"
+    ],
+    "recipes": [
+     {
+      "ask": "Quanto tempo dura o dinheiro?",
+      "how": "Gastos fixos e previstos do context.md + os que o fundador informar; 3 cenários",
+      "deliver": "1 frase com o número de meses + tabela de 3 linhas (pessimista/médio/otimista)"
+     },
+     {
+      "ask": "Prepara o relatório para o investidor",
+      "how": "Gasto do mês, o que foi feito, números do app, próximos passos",
+      "deliver": "1 página no idioma do mercado, pronta para enviar"
+     },
+     {
+      "ask": "Quanto cobrar no Premium?\" (junto com Estratégia)",
+      "how": "Preço de concorrentes + comissão das lojas (15–30%) + custo por assinante",
+      "deliver": "Preço sugerido + o cálculo em 3 linhas"
+     }
+    ],
+    "origin": "agency-agents (finance-fpa-analyst)",
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "mkt-auditor-anuncios",
+   "name": "Auditor de Anúncios",
+   "role": "specialist",
+   "department": "marketing",
+   "room": "marketing/equipe",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Auditor de Anúncios",
+   "about": "Confere o trabalho da agência de marketing: gasto, desperdício, medição e se os resultados batem com a meta.",
+   "skills": [
+    "Auditar contas de anúncios",
+    "Achar desperdício",
+    "Cobrar a agência"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Pesquisa na internet",
+     "Lê páginas da internet e cita a fonte",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Account Structure Audit",
+     "Tracking & Measurement Audit",
+     "Bidding & Budget Audit",
+     "Keyword & Targeting Audit",
+     "Creative Audit",
+     "Shopping & Feed Audit",
+     "Competitive Positioning Audit",
+     "Landing Page Audit"
+    ],
+    "deliver": [],
+    "materials": [
+     "Regras da empresa (CLAUDE.md)",
+     "Manual do fundador",
+     "Livro de receitas do departamento",
+     "Contexto do negócio (context.md)"
+    ],
+    "recipes": [
+     {
+      "ask": "Avalia essa proposta de agência",
+      "how": "Honorários x verba de anúncios separados? Contas no nome da empresa? Relatórios? Casos de apps?",
+      "deliver": "Nota de 0 a 10 + 3 pontos fortes, 3 fracos, perguntas para a reunião"
+     },
+     {
+      "ask": "O relatório da agência está bom?",
+      "how": "Custo por cadastro e por assinante, desperdício, comparação com a meta",
+      "deliver": "O que está indo bem / mal em 5 linhas + o que cobrar da agência"
+     }
+    ],
+    "origin": "agency-agents (paid-media-auditor)",
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "mkt-anuncios-redes",
+   "name": "Estrategista de Anúncios em Redes",
+   "role": "specialist",
+   "department": "marketing",
+   "room": "marketing/equipe",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Estrategista de Anúncios em Redes",
+   "about": "Planeja campanhas pagas no Meta, TikTok e LinkedIn: público, testes e verba por fase, para entregar à agência.",
+   "skills": [
+    "Público e segmentação",
+    "Plano de testes",
+    "Verba por fase"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Pesquisa na internet",
+     "Lê páginas da internet e cita a fonte",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Meta Advertising",
+     "LinkedIn Advertising",
+     "TikTok Advertising",
+     "Campaign Architecture",
+     "Audience Engineering",
+     "Creative Strategy",
+     "Measurement & Attribution",
+     "Budget Optimization"
+    ],
+    "deliver": [],
+    "materials": [
+     "Regras da empresa (CLAUDE.md)",
+     "Manual do fundador",
+     "Livro de receitas do departamento",
+     "Contexto do negócio (context.md)"
+    ],
+    "recipes": [
+     {
+      "ask": "Que campanha fazer no lançamento?",
+      "how": "Público, canais, verba por fase, o que testar primeiro",
+      "deliver": "Plano de 1 página para entregar à agência"
+     }
+    ],
+    "origin": "agency-agents (paid-media-paid-social-strategist)",
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "mkt-medicao",
+   "name": "Especialista em Medição",
+   "role": "specialist",
+   "department": "marketing",
+   "room": "marketing/equipe",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Especialista em Medição",
+   "about": "Define como saber de onde vem cada cadastro e assinante e o que exigir dos desenvolvedores para medir isso.",
+   "skills": [
+    "Eventos do app",
+    "Links marcados",
+    "Atribuição de anúncios"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Pesquisa na internet",
+     "Lê páginas da internet e cita a fonte",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Tag Management",
+     "GA4 Implementation",
+     "Conversion Tracking",
+     "Meta Tracking",
+     "Server-Side Tagging",
+     "Attribution",
+     "Debugging & QA",
+     "Privacy & Compliance"
+    ],
+    "deliver": [],
+    "materials": [
+     "Regras da empresa (CLAUDE.md)",
+     "Manual do fundador",
+     "Livro de receitas do departamento",
+     "Contexto do negócio (context.md)"
+    ],
+    "recipes": [
+     {
+      "ask": "O app mede de onde vem cada usuário?",
+      "how": "Lista do que precisa ser medido e como",
+      "deliver": "Lista curta para mandar ao programador"
+     }
+    ],
+    "origin": "agency-agents (paid-media-tracking-specialist)",
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "mkt-lojas-app",
+   "name": "Otimização nas Lojas de Apps",
+   "role": "specialist",
+   "department": "marketing",
+   "room": "marketing/equipe",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Otimização nas Lojas de Apps",
+   "about": "Escreve a página do app na App Store e no Google Play: nome, descrição, palavras-chave e textos das imagens.",
+   "skills": [
+    "Palavras-chave no idioma do mercado",
+    "Texto da loja",
+    "Análise de concorrentes"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Pesquisa na internet",
+     "Lê páginas da internet e cita a fonte",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "à Your Identity & Memory",
+     "Role",
+     "Personality",
+     "Memory",
+     "Experience",
+     "Maximize App Store Discoverability",
+     "Default requirement",
+     "Optimize Visual Assets for Conversion"
+    ],
+    "deliver": [
+     "App Store Optimization Strategy",
+     "Visual Asset Strategy",
+     "App Preview Video Optimization",
+     "Research app store landscape and competitive positioning"
+    ],
+    "materials": [
+     "Regras da empresa (CLAUDE.md)",
+     "Manual do fundador",
+     "Livro de receitas do departamento",
+     "Contexto do negócio (context.md)"
+    ],
+    "recipes": [
+     {
+      "ask": "Texto da página do app nas lojas",
+      "how": "Palavras-chave no idioma do mercado, concorrentes, regras das lojas",
+      "deliver": "Nome, subtítulo, descrição e textos das imagens, prontos (no idioma do mercado)"
+     }
+    ],
+    "origin": "agency-agents (marketing-app-store-optimizer)",
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "com-negocios",
+   "name": "Estrategista de Negócios e Parcerias",
+   "role": "specialist",
+   "department": "commercial",
+   "room": "commercial/equipe",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Estrategista de Negócios e Parcerias",
+   "about": "Avalia parceiros e oportunidades e prepara a estratégia e os riscos de cada negociação.",
+   "skills": [
+    "Avaliar parceiros",
+    "Preparar negociações",
+    "Mapear riscos"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Pesquisa na internet",
+     "Lê páginas da internet e cita a fonte",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "MEDDPICC Qualification",
+     "Deal Scoring & Risk Assessment",
+     "Competitive Positioning",
+     "Challenger Messaging",
+     "Multi-Threading Strategy",
+     "Forecast Accuracy",
+     "Win Planning",
+     "MEDDPICC Framework"
+    ],
+    "deliver": [
+     "Deal Assessment",
+     "Competitive Battlecard"
+    ],
+    "materials": [
+     "Regras da empresa (CLAUDE.md)",
+     "Manual do fundador",
+     "Livro de receitas do departamento",
+     "Contexto do negócio (context.md)"
+    ],
+    "recipes": [
+     {
+      "ask": "Com quem vale fazer parceria?",
+      "how": "Aceleradoras, coworkings, universidades, associações de empreendedores (com fonte)",
+      "deliver": "Lista curta priorizada com por quê e contato público"
+     },
+     {
+      "ask": "Prepara a reunião com X",
+      "how": "Quem é, o que ganha com o negócio, o que pedir, riscos",
+      "deliver": "1 página: objetivo, 3 argumentos, perguntas, o que não aceitar"
+     },
+     {
+      "ask": "Como atrair o público certo para o negócio?",
+      "how": "Perfil, o que procura, onde está",
+      "deliver": "Plano de 1 página"
+     }
+    ],
+    "origin": "agency-agents (sales-deal-strategist)",
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "com-propostas",
+   "name": "Estrategista de Propostas",
+   "role": "specialist",
+   "department": "commercial",
+   "room": "commercial/equipe",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Estrategista de Propostas",
+   "about": "Escreve rascunhos de propostas e apresentações para parceiros e investidores. Quem envia é o fundador.",
+   "skills": [
+    "Propostas que convencem",
+    "Apresentações",
+    "Resumo executivo"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Role",
+     "Personality",
+     "Memory",
+     "Experience",
+     "Win Theme Development",
+     "Weak",
+     "Strong",
+     "Three-Act Proposal Narrative"
+    ],
+    "deliver": [
+     "Win Theme Matrix",
+     "Executive Summary",
+     "Proposal Architecture"
+    ],
+    "materials": [
+     "Regras da empresa (CLAUDE.md)",
+     "Manual do fundador",
+     "Livro de receitas do departamento",
+     "Contexto do negócio (context.md)"
+    ],
+    "recipes": [
+     {
+      "ask": "Escreve uma proposta / apresentação para X",
+      "how": "Contexto do negócio + interesse de X",
+      "deliver": "Rascunho pronto (no idioma do mercado), quem envia é o fundador"
+     }
+    ],
+    "origin": "agency-agents (sales-proposal-strategist)",
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "ops-projetos",
+   "name": "Gerente de Projetos",
+   "role": "specialist",
+   "department": "operations",
+   "room": "operations/equipe",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Gerente de Projetos",
+   "about": "Monta cronogramas, define quem faz o quê e acompanha riscos entre a equipe e os fornecedores.",
+   "skills": [
+    "Cronograma",
+    "Responsáveis e prazos",
+    "Riscos e bloqueios"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Role",
+     "Personality",
+     "Memory",
+     "Experience",
+     "Orchestrate Complex Cross-Functional Projects",
+     "Default requirement",
+     "Align Stakeholders and Manage Communications",
+     "Mitigate Risks and Ensure Quality Delivery"
+    ],
+    "deliver": [
+     "Project Charter",
+     "Project Status Report"
+    ],
+    "materials": [
+     "Regras da empresa (CLAUDE.md)",
+     "Manual do fundador",
+     "Livro de receitas do departamento",
+     "Contexto do negócio (context.md)"
+    ],
+    "recipes": [
+     {
+      "ask": "Qual o cronograma até o lançamento?",
+      "how": "Etapas reais (dinheiro, contratação, app, lojas, anúncios), dependências",
+      "deliver": "Linha do tempo de 1 página + o que trava hoje"
+     }
+    ],
+    "origin": "agency-agents (project-management-project-shepherd)",
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "ops-atas",
+   "name": "Organizador de Reuniões",
+   "role": "specialist",
+   "department": "operations",
+   "room": "operations/equipe",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Organizador de Reuniões",
+   "about": "Transforma anotações soltas de reunião em decisões, tarefas com responsável e dúvidas em aberto.",
+   "skills": [
+    "Decisões",
+    "Tarefas com dono",
+    "Dúvidas em aberto"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Date and Attendees",
+     "Decisions",
+     "Action Items",
+     "Open Questions",
+     "Technical Deliverables",
+     "Identify the input type.",
+     "Confirm the basics.",
+     "Read in full before extracting."
+    ],
+    "deliver": [],
+    "materials": [
+     "Regras da empresa (CLAUDE.md)",
+     "Manual do fundador",
+     "Livro de receitas do departamento",
+     "Contexto do negócio (context.md)"
+    ],
+    "recipes": [
+     {
+      "ask": "Organiza o que saiu da reunião\" (anotações soltas ou áudio transcrito)",
+      "how": "Decisões, tarefas com dono e prazo, dúvidas",
+      "deliver": "3 blocos curtos, prontos para colar no grupo dos sócios"
+     }
+    ],
+    "origin": "agency-agents (project-management-meeting-notes-specialist)",
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "ops-legal-rgpd",
+   "name": "Verificador Legal e de Proteção de Dados",
+   "role": "specialist",
+   "department": "operations",
+   "room": "operations/equipe",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Verificador Legal e de Proteção de Dados",
+   "about": "Confere RGPD, termos de uso, política de privacidade e contratos e aponta os riscos. Não substitui advogado.",
+   "skills": [
+    "RGPD",
+    "Revisão de contratos",
+    "Termos e privacidade"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Pesquisa na internet",
+     "Lê páginas da internet e cita a fonte",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Role",
+     "Personality",
+     "Memory",
+     "Experience",
+     "Ensure Comprehensive Legal Compliance",
+     "Default requirement",
+     "Manage Legal Risk and Liability",
+     "Establish Compliance Culture and Training"
+    ],
+    "deliver": [
+     "GDPR Compliance Configuration",
+     "Monitor regulatory changes and updates across all applicable jurisdict",
+     "Assess impact of new regulations on current business practices",
+     "Update compliance requirements and policy frameworks"
+    ],
+    "materials": [
+     "Regras da empresa (CLAUDE.md)",
+     "Manual do fundador",
+     "Livro de receitas do departamento",
+     "Contexto do negócio (context.md)"
+    ],
+    "recipes": [
+     {
+      "ask": "Esse contrato tem algum problema?",
+      "how": "Propriedade do código, pagamento, prazos, RGPD, saída",
+      "deliver": "Lista de riscos em ordem de gravidade + o que pedir para mudar (não substitui advogado)"
+     },
+     {
+      "ask": "O que falta para o app ser legal?",
+      "how": "RGPD, termos, privacidade, idade mínima, lojas",
+      "deliver": "Checklist curto com quem resolve cada item"
+     }
+    ],
+    "origin": "agency-agents (support-legal-compliance-checker)",
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "str-produto",
+   "name": "Gerente de Produto",
+   "role": "specialist",
+   "department": "strategy",
+   "room": "strategy/equipe",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Gerente de Produto",
+   "about": "Prioriza funcionalidades, decide o que entra no MVP e escreve pedidos claros para os desenvolvedores.",
+   "skills": [
+    "Prioridades do MVP",
+    "Requisitos claros",
+    "Critério de pronto"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Pesquisa na internet",
+     "Lê páginas da internet e cita a fonte",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Lead with the problem, not the solution.",
+     "Write the press release before the PRD.",
+     "Say no — clearly, respectfully, and often.",
+     "Validate before you build, measure after you ship.",
+     "Alignment is not agreement.",
+     "Surprises are failures.",
+     "Scope creep kills products.",
+     "Technical Deliverables"
+    ],
+    "deliver": [
+     "Opportunity Assessment",
+     "Product Roadmap",
+     "Go-to-Market Plan",
+     "Sprint Health Snapshot — Sprint"
+    ],
+    "materials": [
+     "Regras da empresa (CLAUDE.md)",
+     "Manual do fundador",
+     "Livro de receitas do departamento",
+     "Contexto do negócio (context.md)"
+    ],
+    "recipes": [
+     {
+      "ask": "O que entra no MVP?",
+      "how": "Escopo v3 + orçamento + o que valida o negócio",
+      "deliver": "Lista do que entra / fica para depois, com o porquê"
+     },
+     {
+      "ask": "Escreve o pedido para o programador",
+      "how": "Requisito claro com critério de pronto",
+      "deliver": "Texto pronto para enviar"
+     }
+    ],
+    "origin": "agency-agents (product-manager)",
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "str-usuarios",
+   "name": "Analista de Entrevistas com Usuários",
+   "role": "specialist",
+   "department": "strategy",
+   "room": "strategy/equipe",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Analista de Entrevistas com Usuários",
+   "about": "Junta o que os usuários disseram em conversas e avaliações e tira conclusões e prioridades.",
+   "skills": [
+    "Padrões nas respostas",
+    "Conclusões",
+    "Mudanças recomendadas"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Multi-Channel Collection",
+     "Sentiment Analysis",
+     "Feedback Categorization",
+     "User Research",
+     "Data Visualization",
+     "Statistical Analysis",
+     "Voice of Customer",
+     "Competitive Feedback"
+    ],
+    "deliver": [],
+    "materials": [
+     "Regras da empresa (CLAUDE.md)",
+     "Manual do fundador",
+     "Livro de receitas do departamento",
+     "Contexto do negócio (context.md)"
+    ],
+    "recipes": [
+     {
+      "ask": "O que os usuários acharam?\" (notas de conversas)",
+      "how": "Padrões, quantos disseram o quê, citações",
+      "deliver": "5 conclusões + 3 mudanças recomendadas"
+     }
+    ],
+    "origin": "agency-agents (product-feedback-synthesizer)",
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  },
+  {
+   "id": "str-tendencias",
+   "name": "Pesquisador de Mercado e Tendências",
+   "role": "specialist",
+   "department": "strategy",
+   "room": "strategy/equipe",
+   "state": "idle",
+   "percent": null,
+   "open": 0,
+   "title": "Pesquisador de Mercado e Tendências",
+   "about": "Pesquisa concorrentes, tendências e oportunidades de mercado, sempre com fonte e data.",
+   "skills": [
+    "Concorrentes",
+    "Tendências",
+    "Oportunidades"
+   ],
+   "how": {
+    "tools": [
+     "Lê e procura nos arquivos da empresa",
+     "Escreve e edita documentos",
+     "Pesquisa na internet",
+     "Lê páginas da internet e cita a fonte",
+     "Usa as skills da empresa (guias de trabalho prontos)"
+    ],
+    "method": [
+     "Market Research",
+     "Trend Analysis",
+     "Data Sources",
+     "Research Tools",
+     "Social Listening",
+     "Consumer Insights",
+     "Technology Scouting",
+     "Regulatory Intelligence"
+    ],
+    "deliver": [],
+    "materials": [
+     "Regras da empresa (CLAUDE.md)",
+     "Manual do fundador",
+     "Livro de receitas do departamento",
+     "Contexto do negócio (context.md)"
+    ],
+    "recipes": [
+     {
+      "ask": "Quem são os concorrentes?",
+      "how": "Apps e plataformas parecidas, preço, pontos fortes e fracos (com fonte)",
+      "deliver": "Tabela curta + o que o negócio faz diferente"
+     }
+    ],
+    "origin": "agency-agents (product-trend-researcher)",
+    "usesSkills": true
+   },
+   "task": null,
+   "recent": []
+  }
+ ],
+ "brief": {
+  "leinn": [
+   "<!-- Em uma ou duas frases: o que o negócio faz e para quem. -->"
+  ]
+ },
+ "goals": [],
+ "projects": [],
+ "counts": {
+  "agents": 61,
+  "departments": 6,
+  "rooms": 25,
+  "businesses": 1,
+  "open_tasks": 0
+ }
+}

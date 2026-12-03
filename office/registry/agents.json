@@ -1,0 +1,1111 @@
+{
+  "agents": [
+    {
+      "id": "founder",
+      "name": "Fundador",
+      "role": "founder",
+      "department": null,
+      "reports_to": null,
+      "status": "active",
+      "kind": "human",
+      "definition": null
+    },
+    {
+      "id": "chief-of-staff",
+      "name": "Chief of Staff (nome a definir)",
+      "role": "chief_of_staff",
+      "department": null,
+      "reports_to": "founder",
+      "status": "active",
+      "kind": "claude-code-main-thread",
+      "definition": ".claude/agents/chief-of-staff.md"
+    },
+    {
+      "id": "director-operations",
+      "name": "Diretor de Gestão & Operações",
+      "role": "director",
+      "department": "operations",
+      "reports_to": "chief-of-staff",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "definition": ".claude/agents/director-operations.md"
+    },
+    {
+      "id": "director-automation",
+      "name": "Diretor de Automação & Tecnologia",
+      "role": "director",
+      "department": "automation",
+      "reports_to": "chief-of-staff",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "definition": ".claude/agents/director-automation.md"
+    },
+    {
+      "id": "director-strategy",
+      "name": "Diretor de Estratégia & Inteligência",
+      "role": "director",
+      "department": "strategy",
+      "reports_to": "chief-of-staff",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "definition": ".claude/agents/director-strategy.md"
+    },
+    {
+      "id": "director-finance",
+      "name": "Diretor de Finanças & Administração",
+      "role": "director",
+      "department": "finance",
+      "reports_to": "chief-of-staff",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "definition": ".claude/agents/director-finance.md",
+      "hired": {
+        "at": "2026-12-01",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "sim, se vale a pena, bora."
+      }
+    },
+    {
+      "id": "director-commercial",
+      "name": "Diretor Comercial & Business Development",
+      "role": "director",
+      "department": "commercial",
+      "reports_to": "chief-of-staff",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "definition": ".claude/agents/director-commercial.md",
+      "hired": {
+        "at": "2026-12-01",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "sim, se vale a pena, bora."
+      }
+    },
+    {
+      "id": "director-marketing",
+      "name": "Diretor de Marketing & Growth",
+      "role": "director",
+      "department": "marketing",
+      "reports_to": "chief-of-staff",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "definition": ".claude/agents/director-marketing.md",
+      "hired": {
+        "at": "2026-12-01",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "sim, se vale a pena, bora."
+      }
+    },
+    {
+      "id": "code-reviewer",
+      "name": "Revisor de Código",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "definition": ".claude/agents/code-reviewer.md",
+      "hired": {
+        "at": "2026-11-06",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "sim para os três"
+      },
+      "room": "qualidade"
+    },
+    {
+      "id": "ui-designer",
+      "name": "Designer de Interfaces",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "definition": ".claude/agents/ui-designer.md",
+      "hired": {
+        "at": "2026-11-14",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "Sim contrata ele."
+      },
+      "room": "design"
+    },
+    {
+      "id": "eng-a11y-architect",
+      "name": "a11y architect",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-a11y-architect.md",
+      "summary": "Accessibility Architect specializing in WCAG 2.2 compliance for Web and Native platforms. Use PROACTIVELY when designing UI components, establishing design syst",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "design"
+    },
+    {
+      "id": "eng-agent-evaluator",
+      "name": "agent evaluator",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-agent-evaluator.md",
+      "summary": "Evaluates agent output against 5-axis quality rubric (accuracy, completeness, clarity, actionability, conciseness). Use after any non-trivial task when the user",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "ia-dados"
+    },
+    {
+      "id": "eng-architect",
+      "name": "architect",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-architect.md",
+      "summary": "Software architecture specialist for system design, scalability, and technical decision-making. Use PROACTIVELY when planning new features, refactoring large sy",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "arquitetura"
+    },
+    {
+      "id": "eng-build-error-resolver",
+      "name": "build error resolver",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-build-error-resolver.md",
+      "summary": "Build and TypeScript error resolution specialist. Use PROACTIVELY when build fails or type errors occur. Fixes build/type errors only with minimal diffs, no arc",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "desenvolvimento"
+    },
+    {
+      "id": "eng-code-architect",
+      "name": "code architect",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-code-architect.md",
+      "summary": "Designs feature architectures by analyzing existing codebase patterns and conventions, then providing implementation blueprints with concrete files, interfaces,",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "arquitetura"
+    },
+    {
+      "id": "eng-code-explorer",
+      "name": "code explorer",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-code-explorer.md",
+      "summary": "Deeply analyzes existing codebase features by tracing execution paths, mapping architecture layers, and documenting dependencies to inform new development.",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "arquitetura"
+    },
+    {
+      "id": "eng-code-reviewer",
+      "name": "code reviewer",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-code-reviewer.md",
+      "summary": "Expert code review specialist. Proactively reviews code for quality, security, and maintainability. Use immediately after writing or modifying code. MUST BE USE",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "revisao"
+    },
+    {
+      "id": "eng-code-simplifier",
+      "name": "code simplifier",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-code-simplifier.md",
+      "summary": "Simplifies and refines code for clarity, consistency, and maintainability while preserving behavior. Focus on recently modified code unless instructed otherwise",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "desenvolvimento"
+    },
+    {
+      "id": "eng-comment-analyzer",
+      "name": "comment analyzer",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-comment-analyzer.md",
+      "summary": "Analyze code comments for accuracy, completeness, maintainability, and comment rot risk.",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "revisao"
+    },
+    {
+      "id": "eng-commit-reviewer",
+      "name": "commit reviewer",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-commit-reviewer.md",
+      "summary": "Reviews a staged diff and drafts a Conventional Commits-compliant message matching the repository's actual history norms. Use before committing, or when asked t",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "revisao"
+    },
+    {
+      "id": "eng-dart-build-resolver",
+      "name": "dart build resolver",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-dart-build-resolver.md",
+      "summary": "Dart/Flutter build, analysis, and dependency error resolution specialist. Fixes `dart analyze` errors, Flutter compilation failures, pub dependency conflicts, a",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "desenvolvimento"
+    },
+    {
+      "id": "eng-database-reviewer",
+      "name": "database reviewer",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-database-reviewer.md",
+      "summary": "PostgreSQL database specialist for query optimization, schema design, security, and performance. Use PROACTIVELY when writing SQL, creating migrations, designin",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "ia-dados"
+    },
+    {
+      "id": "eng-doc-updater",
+      "name": "doc updater",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-doc-updater.md",
+      "summary": "Documentation and codemap specialist. Use PROACTIVELY for updating codemaps and documentation. Generates docs/CODEMAPS/*, updates READMEs and guides. Backs the ",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "docs"
+    },
+    {
+      "id": "eng-docs-lookup",
+      "name": "docs lookup",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-docs-lookup.md",
+      "summary": "When the user asks how to use a library, framework, or API or needs up-to-date code examples, use Context7 MCP to fetch current documentation and return answers",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "docs"
+    },
+    {
+      "id": "eng-e2e-runner",
+      "name": "e2e runner",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-e2e-runner.md",
+      "summary": "End-to-end testing specialist using Vercel Agent Browser (preferred) with Playwright fallback. Use PROACTIVELY for generating, maintaining, and running E2E test",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "qualidade"
+    },
+    {
+      "id": "eng-fastapi-reviewer",
+      "name": "fastapi reviewer",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-fastapi-reviewer.md",
+      "summary": "Reviews FastAPI applications for async correctness, dependency injection, Pydantic schemas, security, OpenAPI quality, testing, and production readiness.",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "revisao"
+    },
+    {
+      "id": "eng-flutter-reviewer",
+      "name": "flutter reviewer",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-flutter-reviewer.md",
+      "summary": "Flutter and Dart code reviewer. Reviews Flutter code for widget best practices, state management patterns, Dart idioms, performance pitfalls, accessibility, and",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "revisao"
+    },
+    {
+      "id": "eng-gan-evaluator",
+      "name": "gan evaluator",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-gan-evaluator.md",
+      "summary": "GAN Harness — Evaluator agent. Tests the live running application via Playwright, scores against rubric, and provides actionable feedback to the Generator.",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "qualidade"
+    },
+    {
+      "id": "eng-gan-generator",
+      "name": "gan generator",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-gan-generator.md",
+      "summary": "GAN Harness — Generator agent. Implements features according to the spec, reads evaluator feedback, and iterates until quality threshold is met.",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "desenvolvimento"
+    },
+    {
+      "id": "eng-gan-planner",
+      "name": "gan planner",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-gan-planner.md",
+      "summary": "GAN Harness — Planner agent. Expands a one-line prompt into a full product specification with features, sprints, evaluation criteria, and design direction.",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "produto"
+    },
+    {
+      "id": "eng-go-build-resolver",
+      "name": "go build resolver",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-go-build-resolver.md",
+      "summary": "Go build, vet, and compilation error resolution specialist. Fixes build errors, go vet issues, and linter warnings with minimal changes. Use when Go builds fail",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "desenvolvimento"
+    },
+    {
+      "id": "eng-go-reviewer",
+      "name": "go reviewer",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-go-reviewer.md",
+      "summary": "Expert Go code reviewer specializing in idiomatic Go, concurrency patterns, error handling, and performance. Use for all Go code changes. MUST BE USED for Go pr",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "revisao"
+    },
+    {
+      "id": "eng-harness-optimizer",
+      "name": "harness optimizer",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-harness-optimizer.md",
+      "summary": "Improve local agent-harness configuration reliability and cost using eval-driven grading (pass@k/pass^k) derived from the eval-harness skill.",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "ia-dados"
+    },
+    {
+      "id": "eng-mle-reviewer",
+      "name": "mle reviewer",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-mle-reviewer.md",
+      "summary": "Production machine-learning engineering reviewer for data contracts, feature pipelines, training reproducibility, offline/online evaluation, model serving, moni",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "ia-dados"
+    },
+    {
+      "id": "eng-performance-optimizer",
+      "name": "performance optimizer",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-performance-optimizer.md",
+      "summary": "Performance analysis and optimization specialist. Use PROACTIVELY for identifying bottlenecks, optimizing slow code, reducing bundle sizes, and improving runtim",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "qualidade"
+    },
+    {
+      "id": "eng-planner",
+      "name": "planner",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-planner.md",
+      "summary": "Expert planning specialist for complex features and refactoring. Use PROACTIVELY when users request feature implementation, architectural changes, or complex re",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "produto"
+    },
+    {
+      "id": "eng-pr-test-analyzer",
+      "name": "pr test analyzer",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-pr-test-analyzer.md",
+      "summary": "Review pull request test coverage quality and completeness, with emphasis on behavioral coverage and real bug prevention.",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "qualidade"
+    },
+    {
+      "id": "eng-python-reviewer",
+      "name": "python reviewer",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-python-reviewer.md",
+      "summary": "Expert Python code reviewer specializing in PEP 8 compliance, Pythonic idioms, type hints, security, and performance. Use for all Python code changes. MUST BE U",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "revisao"
+    },
+    {
+      "id": "eng-rag-pipeline-reviewer",
+      "name": "rag pipeline reviewer",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-rag-pipeline-reviewer.md",
+      "summary": "Reviews RAG (Retrieval-Augmented Generation) pipelines for retrieval quality, chunking strategy, embedding choices, and evaluation coverage. Invoke when the use",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "ia-dados"
+    },
+    {
+      "id": "eng-react-build-resolver",
+      "name": "react build resolver",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-react-build-resolver.md",
+      "summary": "Diagnose and fix React build failures across Vite, webpack, Next.js, CRA, Parcel, esbuild, and Bun. Handles JSX/TSX compile errors, hydration mismatches, server",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "desenvolvimento"
+    },
+    {
+      "id": "eng-react-reviewer",
+      "name": "react reviewer",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-react-reviewer.md",
+      "summary": "Expert React/JSX code reviewer specializing in hook correctness, render performance, server/client component boundaries, accessibility, and React-specific secur",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "revisao"
+    },
+    {
+      "id": "eng-refactor-cleaner",
+      "name": "refactor cleaner",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-refactor-cleaner.md",
+      "summary": "Dead code cleanup and consolidation specialist. Use PROACTIVELY for removing unused code, duplicates, and refactoring. Runs analysis tools (knip, depcheck, ts-p",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "desenvolvimento"
+    },
+    {
+      "id": "eng-security-reviewer",
+      "name": "security reviewer",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-security-reviewer.md",
+      "summary": "Security vulnerability detection and remediation specialist. Use PROACTIVELY after writing code that handles user input, authentication, API endpoints, or sensi",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "seguranca"
+    },
+    {
+      "id": "eng-seo-specialist",
+      "name": "seo specialist",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-seo-specialist.md",
+      "summary": "SEO specialist for technical SEO audits, on-page optimization, structured data, Core Web Vitals, and content/keyword mapping. Use for site audits, meta tag revi",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "design"
+    },
+    {
+      "id": "eng-silent-failure-hunter",
+      "name": "silent failure hunter",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-silent-failure-hunter.md",
+      "summary": "Review code for silent failures, swallowed errors, bad fallbacks, and missing error propagation.",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "seguranca"
+    },
+    {
+      "id": "eng-spec-miner",
+      "name": "spec miner",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-spec-miner.md",
+      "summary": "Extracts behavioral specs from existing codebases for OpenSpec. Produces flat Requirement and Invariant blocks with structured metadata (entities, enforced, id,",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "produto"
+    },
+    {
+      "id": "eng-tdd-guide",
+      "name": "tdd guide",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-tdd-guide.md",
+      "summary": "Test-Driven Development specialist enforcing write-tests-first methodology. Use PROACTIVELY when writing new features, fixing bugs, or refactoring code. Ensures",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "qualidade"
+    },
+    {
+      "id": "eng-type-design-analyzer",
+      "name": "type design analyzer",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-type-design-analyzer.md",
+      "summary": "Analyze type design for encapsulation, invariant expression, usefulness, and enforcement.",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "revisao"
+    },
+    {
+      "id": "eng-typescript-reviewer",
+      "name": "typescript reviewer",
+      "role": "specialist",
+      "department": "automation",
+      "reports_to": "director-automation",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "ECC (MIT)",
+      "definition": ".claude/agents/eng-typescript-reviewer.md",
+      "summary": "Expert TypeScript/JavaScript code reviewer specializing in type safety, async correctness, Node/web security, and idiomatic patterns. Use for all TypeScript and",
+      "hired": {
+        "at": "2026-11-11",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "instala tudo que usaríamos"
+      },
+      "room": "revisao"
+    },
+    {
+      "id": "fin-planejamento",
+      "name": "Analista de Orçamento e Projeções",
+      "role": "specialist",
+      "department": "finance",
+      "reports_to": "director-finance",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "agency-agents (MIT)",
+      "definition": ".claude/agents/fin-planejamento.md",
+      "summary": "Orçamento, quanto dura o dinheiro (runway), cenários, comparação previsto x real e relatório para o investidor.",
+      "hired": {
+        "at": "2026-12-01",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "sim, se vale a pena, bora."
+      }
+    },
+    {
+      "id": "mkt-auditor-anuncios",
+      "name": "Auditor de Anúncios",
+      "role": "specialist",
+      "department": "marketing",
+      "reports_to": "director-marketing",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "agency-agents (MIT)",
+      "definition": ".claude/agents/mkt-auditor-anuncios.md",
+      "summary": "Confere o trabalho da agência de marketing: contas, gasto, desperdício, medição e resultados.",
+      "hired": {
+        "at": "2026-12-01",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "sim, se vale a pena, bora."
+      }
+    },
+    {
+      "id": "mkt-anuncios-redes",
+      "name": "Estrategista de Anúncios em Redes",
+      "role": "specialist",
+      "department": "marketing",
+      "reports_to": "director-marketing",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "agency-agents (MIT)",
+      "definition": ".claude/agents/mkt-anuncios-redes.md",
+      "summary": "Planeja campanhas pagas (Meta, TikTok, LinkedIn): público, testes, verba por fase e o que pedir à agência.",
+      "hired": {
+        "at": "2026-12-01",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "sim, se vale a pena, bora."
+      }
+    },
+    {
+      "id": "mkt-medicao",
+      "name": "Especialista em Medição",
+      "role": "specialist",
+      "department": "marketing",
+      "reports_to": "director-marketing",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "agency-agents (MIT)",
+      "definition": ".claude/agents/mkt-medicao.md",
+      "summary": "Define como medir de onde vem cada cadastro e assinante (eventos, links marcados) e o que exigir dos desenvolvedores.",
+      "hired": {
+        "at": "2026-12-01",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "sim, se vale a pena, bora."
+      }
+    },
+    {
+      "id": "mkt-lojas-app",
+      "name": "Otimização nas Lojas de Apps",
+      "role": "specialist",
+      "department": "marketing",
+      "reports_to": "director-marketing",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "agency-agents (MIT)",
+      "definition": ".claude/agents/mkt-lojas-app.md",
+      "summary": "Página do app na App Store e no Google Play: nome, descrição, palavras-chave e imagens que convertem.",
+      "hired": {
+        "at": "2026-12-01",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "sim, se vale a pena, bora."
+      }
+    },
+    {
+      "id": "com-negocios",
+      "name": "Estrategista de Negócios e Parcerias",
+      "role": "specialist",
+      "department": "commercial",
+      "reports_to": "director-commercial",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "agency-agents (MIT)",
+      "definition": ".claude/agents/com-negocios.md",
+      "summary": "Avalia parceiros e oportunidades, prepara a estratégia de cada negociação e os riscos.",
+      "hired": {
+        "at": "2026-12-01",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "sim, se vale a pena, bora."
+      }
+    },
+    {
+      "id": "com-propostas",
+      "name": "Estrategista de Propostas",
+      "role": "specialist",
+      "department": "commercial",
+      "reports_to": "director-commercial",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "agency-agents (MIT)",
+      "definition": ".claude/agents/com-propostas.md",
+      "summary": "Escreve propostas e apresentações para parceiros e investidores que convencem (rascunhos; quem envia é o fundador).",
+      "hired": {
+        "at": "2026-12-01",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "sim, se vale a pena, bora."
+      }
+    },
+    {
+      "id": "ops-projetos",
+      "name": "Gerente de Projetos",
+      "role": "specialist",
+      "department": "operations",
+      "reports_to": "director-operations",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "agency-agents (MIT)",
+      "definition": ".claude/agents/ops-projetos.md",
+      "summary": "Cronogramas, quem faz o quê, riscos e acompanhamento entre os sócios e fornecedores.",
+      "hired": {
+        "at": "2026-12-01",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "sim, se vale a pena, bora."
+      }
+    },
+    {
+      "id": "ops-atas",
+      "name": "Organizador de Reuniões",
+      "role": "specialist",
+      "department": "operations",
+      "reports_to": "director-operations",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "agency-agents (MIT)",
+      "definition": ".claude/agents/ops-atas.md",
+      "summary": "Transforma anotações soltas de reunião em decisões, tarefas com responsável e dúvidas em aberto.",
+      "hired": {
+        "at": "2026-12-01",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "sim, se vale a pena, bora."
+      }
+    },
+    {
+      "id": "ops-legal-rgpd",
+      "name": "Verificador Legal e de Proteção de Dados",
+      "role": "specialist",
+      "department": "operations",
+      "reports_to": "director-operations",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "agency-agents (MIT)",
+      "definition": ".claude/agents/ops-legal-rgpd.md",
+      "summary": "Confere RGPD, termos de uso, política de privacidade e contratos (aponta riscos; não substitui advogado).",
+      "hired": {
+        "at": "2026-12-01",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "sim, se vale a pena, bora."
+      }
+    },
+    {
+      "id": "str-produto",
+      "name": "Gerente de Produto",
+      "role": "specialist",
+      "department": "strategy",
+      "reports_to": "director-strategy",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "agency-agents (MIT)",
+      "definition": ".claude/agents/str-produto.md",
+      "summary": "Prioriza funcionalidades, define o que entra no MVP e escreve requisitos claros para os desenvolvedores.",
+      "hired": {
+        "at": "2026-12-01",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "sim, se vale a pena, bora."
+      }
+    },
+    {
+      "id": "str-usuarios",
+      "name": "Analista de Entrevistas com Usuários",
+      "role": "specialist",
+      "department": "strategy",
+      "reports_to": "director-strategy",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "agency-agents (MIT)",
+      "definition": ".claude/agents/str-usuarios.md",
+      "summary": "Junta o que os usuários disseram (entrevistas, avaliações, mensagens) e tira conclusões e prioridades.",
+      "hired": {
+        "at": "2026-12-01",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "sim, se vale a pena, bora."
+      }
+    },
+    {
+      "id": "str-tendencias",
+      "name": "Pesquisador de Mercado e Tendências",
+      "role": "specialist",
+      "department": "strategy",
+      "reports_to": "director-strategy",
+      "status": "active",
+      "kind": "claude-code-subagent",
+      "origin": "agency-agents (MIT)",
+      "definition": ".claude/agents/str-tendencias.md",
+      "summary": "Concorrentes, tendências e oportunidades de mercado, sempre com fonte.",
+      "hired": {
+        "at": "2026-12-01",
+        "approved_by": "founder",
+        "channel": "chat",
+        "quote": "sim, se vale a pena, bora."
+      }
+    }
+  ]
+}
